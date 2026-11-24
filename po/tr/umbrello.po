@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: umbrello\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 03:00+0000\n"
-"PO-Revision-Date: 2026-11-18 19:20+0300\n"
+"PO-Revision-Date: 2026-11-23 18:16+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -790,7 +790,7 @@ msgstr "Öznitelik erişimci yöntemleri"
 #: codegenerators/ruby/rubycodegenerationformbase.ui:133
 #, kde-format
 msgid "Default attribute accessor scope:"
-msgstr "Öntanımlı öznitelik erişimcisi kapsamı:"
+msgstr "Varsayılan öznitelik erişimcisi kapsamı:"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, m_accessorScopeCB)
 #. i18n: ectx: property (text), item, widget (KComboBox, m_assocFieldScopeCB)
@@ -856,7 +856,7 @@ msgstr "Üst nesneden"
 #: codegenerators/ruby/rubycodegenerationformbase.ui:174
 #, kde-format
 msgid "Default association field scope:"
-msgstr "Öntanımlı ilişkilendirme alanı kapsamı:"
+msgstr "Varsayılan ilişkilendirme alanı kapsamı:"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, m_assocFieldScopeCB)
 #: codegenerators/d/dcodegenerationformbase.ui:236
@@ -2157,7 +2157,7 @@ msgstr "Arama terimi:"
 #: dialogs/multipagedialogbase.cpp:67
 #, kde-format
 msgid "Default"
-msgstr "Öntanımlı"
+msgstr "Varsayılan"
 
 #: dialogs/multipagedialogbase.cpp:299 dialogs/multipagedialogbase.cpp:313
 #: dialogs/multipagedialogbase.cpp:323
@@ -2684,12 +2684,12 @@ msgstr "Başlangıç Kapsamı"
 #: dialogs/pages/classoptionspage.cpp:296
 #, kde-format
 msgid "Default attribute scope:"
-msgstr "Öntanımlı öznitelik kapsamı:"
+msgstr "Varsayılan öznitelik kapsamı:"
 
 #: dialogs/pages/classoptionspage.cpp:299
 #, kde-format
 msgid "Default operation scope:"
-msgstr "Öntanımlı işlem kapsamı:"
+msgstr "Varsayılan işlem kapsamı:"
 
 #: dialogs/pages/classoptionspage.cpp:333
 #, kde-format
@@ -3010,7 +3010,7 @@ msgstr "Şununla yeni bir projeye başla:"
 #: dialogs/pages/generaloptionpage.cpp:136
 #, kde-format
 msgid "Default Language :"
-msgstr "Öntanımlı dil:"
+msgstr "Varsayılan dil:"
 
 #: dialogs/pages/packagecontentspage.cpp:40
 #, kde-format
@@ -3183,7 +3183,7 @@ msgstr "&Metin:"
 #, kde-format
 msgctxt "default text color button"
 msgid "Defaul&t"
-msgstr "Ö&ntanımlı"
+msgstr "&Varsayılan"
 
 #: dialogs/pages/umlwidgetstylepage.cpp:119
 #, kde-format
@@ -3195,7 +3195,7 @@ msgstr "&Çizgi:"
 #, kde-format
 msgctxt "default line color button"
 msgid "&Default"
-msgstr "Ö&ntanımlı"
+msgstr "&Varsayılan"
 
 #: dialogs/pages/umlwidgetstylepage.cpp:129
 #, kde-format
@@ -3206,7 +3206,7 @@ msgstr "&Dolgu:"
 #, kde-format
 msgctxt "default fill color button"
 msgid "D&efault"
-msgstr "Ö&ntanımlı"
+msgstr "&Varsayılan"
 
 #: dialogs/pages/umlwidgetstylepage.cpp:139
 #, kde-format
@@ -3223,7 +3223,7 @@ msgstr "&Arka plan:"
 #, kde-format
 msgctxt "default background color button"
 msgid "De&fault"
-msgstr "Ö&ntanımlı"
+msgstr "&Varsayılan"
 
 #: dialogs/pages/umlwidgetstylepage.cpp:159
 #, kde-format
@@ -3235,7 +3235,7 @@ msgstr "Iz&gara noktası:"
 #, kde-format
 msgctxt "default grid dot color button"
 msgid "Def&ault"
-msgstr "Ö&ntanımlı"
+msgstr "&Varsayılan"
 
 #: dialogs/pages/umlwidgetstylepage.cpp:174
 #, kde-format
@@ -3253,7 +3253,7 @@ msgstr "Çizgi &genişliği:"
 #, kde-format
 msgctxt "default line width button"
 msgid "Defa&ult"
-msgstr "Ö&ntanımlı"
+msgstr "&Varsayılan"
 
 #: dialogs/pages/umlwidgetstylepage.cpp:203
 #, kde-format
@@ -3489,7 +3489,7 @@ msgstr "&Tür:"
 #, kde-format
 msgctxt "default value"
 msgid "&Default:"
-msgstr "Ö&ntanımlı:"
+msgstr "&Varsayılan:"
 
 #: dialogs/umlattributedialog.cpp:43
 #, kde-format
@@ -3701,7 +3701,7 @@ msgstr "Boş Değer Olarak Ayarla"
 #: dialogs/umlforeignkeyconstraintdialog.cpp:271
 #, kde-format
 msgid "Set Default"
-msgstr "Öntanımlı Olarak Ayarla"
+msgstr "Varsayılan Olarak Ayarla"
 
 #: dialogs/umlforeignkeyconstraintdialog.cpp:292
 #, kde-format
@@ -3940,7 +3940,7 @@ msgstr "Diyagram Stili"
 #: dialogs/widgets/defaultvaluewidget.cpp:36
 #, kde-format
 msgid "&Default value:"
-msgstr "Ö&ntanımlı değer:"
+msgstr "&Varsayılan değer:"
 
 #: dialogs/widgets/imagetypewidget.cpp:28
 #, kde-format
@@ -3982,7 +3982,7 @@ msgstr "&Tablo"
 #, kde-format
 msgctxt "draw as default"
 msgid "&Default"
-msgstr "Ö&ntanımlı"
+msgstr "&Varsayılan"
 
 #: dialogs/widgets/umlartifacttypewidget.cpp:32
 #, kde-format
@@ -6251,13 +6251,13 @@ msgstr "Başlangıçta yüklenecek olan diyagram"
 #: umbrello.kcfg:102
 #, kde-format
 msgid "Default Language at Startup"
-msgstr "Başlangıçtaki Öntanımlı Dil"
+msgstr "Başlangıçtaki Varsayılan Dil"
 
 #. i18n: ectx: whatsthis, entry (defaultLanguage), group (General Options)
 #: umbrello.kcfg:103
 #, kde-format
 msgid "The Language that Umbrello should start with by default"
-msgstr "Umbrello’nun öntanımlı olarak başlaması gereken dil"
+msgstr "Umbrello’nun varsayılan olarak başlaması gereken dil"
 
 #. i18n: ectx: label, entry (uml2), group (General Options)
 #: umbrello.kcfg:135
@@ -6500,14 +6500,14 @@ msgstr "İşlem imzasını göster"
 #: umbrello.kcfg:259 umbrello.kcfg:260
 #, kde-format
 msgid "Default Attribute Scope"
-msgstr "Öntanımlı öznitelik kapsamı"
+msgstr "Varsayılan öznitelik kapsamı"
 
 #. i18n: ectx: label, entry (defaultOperationScope), group (Class Options)
 #. i18n: ectx: whatsthis, entry (defaultOperationScope), group (Class Options)
 #: umbrello.kcfg:271 umbrello.kcfg:272
 #, kde-format
 msgid "Default Operation Scope"
-msgstr "Öntanımlı işlem kapsamı"
+msgstr "Varsayılan işlem kapsamı"
 
 #. i18n: ectx: label, entry (height), group (Code Viewer Options)
 #: umbrello.kcfg:285
@@ -6694,25 +6694,25 @@ msgstr "Kullanılacak yorumların stilini ayarlar"
 #: umbrello.kcfg:380
 #, kde-format
 msgid "Default Association Field Scope"
-msgstr "Öntanımlı ilişkilendirme alanın kapsamı"
+msgstr "Varsayılan ilişkilendirme alanı kapsamı"
 
 #. i18n: ectx: whatsthis, entry (defaultAssocFieldScope), group (Code Generation)
 #: umbrello.kcfg:381
 #, kde-format
 msgid "Sets the default Association field scope"
-msgstr "Öntanımlı ilişkilendirme alanının kapsamını ayarlar"
+msgstr "Varsayılan ilişkilendirme alanının kapsamını ayarlar"
 
 #. i18n: ectx: label, entry (defaultAttributeAccessorScope), group (Code Generation)
 #: umbrello.kcfg:392
 #, kde-format
 msgid "Default Attribute Accessor Scope"
-msgstr "Öntanımlı öznitelik erişimcisi kapsamı"
+msgstr "Varsayılan öznitelik erişimcisi kapsamı"
 
 #. i18n: ectx: whatsthis, entry (defaultAttributeAccessorScope), group (Code Generation)
 #: umbrello.kcfg:393
 #, kde-format
 msgid "Sets the default attribute accessor scope"
-msgstr "Öntanımlı öznitellik erişimcisinin kapsamını ayarlar"
+msgstr "Varsayılan öznitellik erişimcisinin kapsamını ayarlar"
 
 #. i18n: ectx: label, entry (forceDoc), group (Code Generation)
 #: umbrello.kcfg:404
@@ -7253,7 +7253,7 @@ msgstr "&Yeni Sınıf Sihirbazı…"
 #: umlapp.cpp:355
 #, kde-format
 msgid "&Add Default Datatypes for Active Language"
-msgstr "Etkin Dil için Öntanımlı Veri Türlerini &Ekle"
+msgstr "Etkin Dil için Varsayılan Veri Türlerini &Ekle"
 
 #: umlapp.cpp:362
 #, kde-format
@@ -7353,7 +7353,7 @@ msgstr "Geri alınan son eylemi yinele"
 #: umlapp.cpp:441
 #, kde-format
 msgid "Set the default program preferences"
-msgstr "Öntanımlı uygulama tercilerini ayarla"
+msgstr "Varsayılan uygulama tercihlerini ayarla"
 
 #: umlapp.cpp:445
 #, kde-format
