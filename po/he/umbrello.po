@@ -7,16 +7,16 @@ msgstr ""
 "Project-Id-Version: umbrello\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 00:16+0000\n"
-"PO-Revision-Date: 2026-09-17 10:34+0300\n"
+"PO-Revision-Date: 2026-11-26 10:06+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
-"Language-Team: צוות התרגום של KDE ישראל\n"
+"Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
 "Language: he\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n == 1) ? 0 : ((n == 2) ? 1 : ((n > 10 && "
 "n % 10 == 0) ? 2 : 3));\n"
-"X-Generator: Lokalize 26.08.0\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -4071,7 +4071,7 @@ msgstr "יצירת Docbook נכשלה…"
 #: docgenerators/docbookgeneratorjob.cpp:220
 #, kde-format
 msgid "Exporting to DocBook..."
-msgstr ""
+msgstr "מתבצע ייצוא ל־DocBook…"
 
 #: docgenerators/main.cpp:33 docgenerators/main.cpp:46
 #, kde-format
@@ -4180,12 +4180,12 @@ msgstr "יוצר הגרסה ההתחלתית."
 #: main.cpp:132 main.cpp:135
 #, kde-format
 msgid "Bug fixing, porting work, code cleanup, new features."
-msgstr ""
+msgstr "תיקון תקלות, עבודת הסבה, ניקוי קוד, יכולות חדשים."
 
 #: main.cpp:138
 #, kde-format
 msgid "Porting work, code cleanup, new features."
-msgstr ""
+msgstr "עבודת הסבה, ניקוי קוד, יכולות חדשות."
 
 #: main.cpp:141
 #, kde-format
@@ -4195,7 +4195,7 @@ msgstr "מתחזק נוכחי."
 #: main.cpp:144
 #, kde-format
 msgid "A lot of work for C++ and Java code generation. Codeeditor."
-msgstr ""
+msgstr "הרבה עבודה על יצירת קוד C++‎ ו־Java. עורך"
 
 #: main.cpp:153
 #, kde-format
