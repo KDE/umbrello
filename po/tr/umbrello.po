@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: umbrello\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 03:00+0000\n"
-"PO-Revision-Date: 2026-11-26 18:14+0300\n"
+"PO-Revision-Date: 2026-12-03 20:55+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -597,13 +597,13 @@ msgstr "QString"
 #: codegenerators/cpp/cppcodegenerationformbase.ui:496
 #, kde-format
 msgid "string"
-msgstr "dizi"
+msgstr "dizge"
 
 #. i18n: ectx: property (text), widget (QLabel, ui_textLabelStringClass)
 #: codegenerators/cpp/cppcodegenerationformbase.ui:295
 #, kde-format
 msgid "<p align=\"center\">String</p>"
-msgstr "<p align=\"center\">Dizi</p>"
+msgstr "<p align=\"center\">Dizge</p>"
 
 #. i18n: ectx: property (text), widget (QLabel, ui_textLabelListClass)
 #: codegenerators/cpp/cppcodegenerationformbase.ui:311
@@ -6894,38 +6894,38 @@ msgstr "Genel erişimcileri etkinleştirir/devre dışı bırakır"
 #: umbrello.kcfg:513
 #, kde-format
 msgid "String Class Name"
-msgstr "Dizi sınıfı adı"
+msgstr "Dizge sınıfı adı"
 
 #. i18n: ectx: whatsthis, entry (stringClassName), group (CPP Code Generation)
 #: umbrello.kcfg:514
 #, kde-format
 msgid "The name of the string class"
-msgstr "Dizi sınıfının adı"
+msgstr "Dizge sınıfının adını belirtir."
 
 #. i18n: ectx: label, entry (stringClassNameInclude), group (CPP Code Generation)
 #: umbrello.kcfg:518
 #, kde-format
 msgid "String Class Name Include"
-msgstr "Dizi sınıfı adı include’u"
+msgstr "Dizge sınıfı adı include’u"
 
 #. i18n: ectx: whatsthis, entry (stringClassNameInclude), group (CPP Code Generation)
 #: umbrello.kcfg:519
 #, kde-format
 msgid "The name of the string class to be included"
-msgstr "İçerilecek dizi sınıfının adı"
+msgstr "İçerilecek dizge sınıfının adını belirtir."
 
 #. i18n: ectx: label, entry (stringIncludeIsGlobal), group (CPP Code Generation)
 #: umbrello.kcfg:523
 #, kde-format
 msgid "String Include is Global"
-msgstr "Dizi include’u global"
+msgstr "Dizge include’u global"
 
 #. i18n: ectx: whatsthis, entry (stringIncludeIsGlobal), group (CPP Code Generation)
 #: umbrello.kcfg:524
 #, kde-format
 msgid "Enables/Disables global inclusion of string"
 msgstr ""
-"Dizinin global bir biçimde içerilmesini etkinleştirir/devre dışı bırakır"
+"Dizgenin global bir biçimde içerilmesini etkinleştirir/devre dışı bırakır."
 
 #. i18n: ectx: label, entry (vectorClassName), group (CPP Code Generation)
 #: umbrello.kcfg:528
