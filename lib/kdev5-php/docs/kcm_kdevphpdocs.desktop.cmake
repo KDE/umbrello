@@ -43,5 +43,6 @@ Name[sv]=PHP-dokumentation
 Name[tr]=PHPUnit Belgelendirmesi
 Name[ug]=PHP پۈتۈكى
 Name[uk]=Документація з PHP
+Name[uz]=PHP hujjatlari
 Name[zh_CN]=PHP 文档
 Name[zh_TW]=PHP 說明文件

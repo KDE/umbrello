@@ -38,6 +38,7 @@ Name[sr@latin]=Podrazumevani raspored za slučaj upotrebe
 Name[sv]=Standardlayout för användarfall
 Name[tr]=Kullanım Durumu Varsayılan Yerleşimi
 Name[uk]=Типове компонування випадку використання
+Name[uz]=Foydalaniş holati standart tartibi
 Name[zh_CN]=用例默认布局
 Name[zh_TW]=UseCase 預設佈局
 Comment=Usecase Default Layout
@@ -79,6 +80,7 @@ Comment[sr@latin]=Podrazumevani raspored za slučaj upotrebe
 Comment[sv]=Standardlayout för användarfall
 Comment[tr]=Kullanım Durumu Varsayılan Yerleşimi
 Comment[uk]=Типове компонування випадку використання
+Comment[uz]=Foydalaniş holati standart tartibi
 Comment[zh_CN]=用例默认布局
 Comment[zh_TW]=Usecase 預設佈局
 
