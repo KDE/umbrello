@@ -61,4 +61,3 @@ sudo docker run \
     $options \
     -it $ci_image \
     /bin/bash -c "cd /mnt; $shopts tools/ci-install.sh; tools/ci-build.sh; bash"
-
