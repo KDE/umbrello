@@ -16,7 +16,7 @@ msgstr ""
 "Project-Id-Version: umbrello\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 00:16+0000\n"
-"PO-Revision-Date: 2026-11-11 22:58+0200\n"
+"PO-Revision-Date: 2026-12-19 09:16+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -135,7 +135,7 @@ msgstr "Синхронное сообщение кооперации"
 #: basictypes.cpp:340
 #, kde-format
 msgid "Sequence Message"
-msgstr "Cообщение последовательности"
+msgstr "Сообщение последовательности"
 
 #: basictypes.cpp:342
 #, kde-format
@@ -145,7 +145,7 @@ msgstr "Самосообщение кооперации"
 #: basictypes.cpp:344
 #, kde-format
 msgid "Sequence Self Message"
-msgstr "Cамосообщение последовательности"
+msgstr "Самосообщение последовательности"
 
 #: basictypes.cpp:346 worktoolbar.cpp:333
 #, kde-format
@@ -3354,7 +3354,7 @@ msgstr "Параметры класса"
 #: dialogs/settingsdialog.cpp:123 umllistview.cpp:1446
 #, kde-format
 msgid "Code Importer"
-msgstr "Импортер кода"
+msgstr "Импортёр кода"
 
 #: dialogs/settingsdialog.cpp:123
 #, kde-format
@@ -3742,7 +3742,7 @@ msgstr "Локальный столбец"
 #: dialogs/umlforeignkeyconstraintdialog.cpp:312
 #, kde-format
 msgid "Referenced Column"
-msgstr "Cтолбец, на который указывает ссылка"
+msgstr "Столбец, на который указывает ссылка"
 
 #: dialogs/umlforeignkeyconstraintdialog.cpp:319
 #: dialogs/umluniqueconstraintdialog.cpp:108
@@ -4664,7 +4664,7 @@ msgstr "Сообщение создания"
 #: menus/listpopupmenu.cpp:214
 #, kde-format
 msgid "Destroy Message"
-msgstr "Cообщение деструкции"
+msgstr "Сообщение деструкции"
 
 #: menus/listpopupmenu.cpp:215 worktoolbar.cpp:328
 #, kde-format
@@ -6827,7 +6827,7 @@ msgstr "Каталог, в который будет выводиться код
 #, kde-format
 msgid "The policy to be followed when there are name conflicts"
 msgstr ""
-"Политика, которой необходимо следовать при возникновении конфликта имен"
+"Политика, которой необходимо следовать при возникновении конфликта имён"
 
 #. i18n: ectx: label, entry (autoGenAccessors), group (CPP Code Generation)
 #: umbrello.kcfg:483
@@ -6881,7 +6881,7 @@ msgstr "Пакет является пространством имён"
 #: umbrello.kcfg:504
 #, kde-format
 msgid "Enables/Disables treating a package as a namespace"
-msgstr "Трактовать пакеты как пространства имен"
+msgstr "Трактовать пакеты как пространства имён"
 
 #. i18n: ectx: label, entry (publicAccessors), group (CPP Code Generation)
 #: umbrello.kcfg:508
