@@ -1,31 +1,32 @@
 # Copyright (C) YEAR This_file_is_part_of_KDE
 # This file is distributed under the same license as the PACKAGE package.
 # Vit Pelcak <vit@pelcak.org>, 2018.
+# SPDX-FileCopyrightText: 2026 Libor Filípek <libor.filipek@gmail.com>
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 00:16+0000\n"
-"PO-Revision-Date: 2018-04-03 13:59+0100\n"
-"Last-Translator: Vit Pelcak <vit@pelcak.org>\n"
+"PO-Revision-Date: 2026-12-28 01:32+0100\n"
+"Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Lokalize 2.0\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Vít Pelčák"
+msgstr "Vít Pelčák,Libor Filípek"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
-msgstr "vit@pelcak.org"
+msgstr "vit@pelcak.org,libor.filipek@gmail.com"
 
 #: completion/implementationitem.cpp:60
 #, kde-format
@@ -67,6 +68,20 @@ msgid ""
 "your choice. Make sure you downloaded the <span style=\" font-style:italic;"
 "\">\"Many HTML files\"</span> package.</p></body></html>"
 msgstr ""
+"<!DOCTYPE HTML PUBLIC „-//W3C//DTD HTML 4.0//EN“ „http://www.w3.org/TR/REC-"
+"html40/strict.dtd“>\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:‚DejaVu Sans‘; font-size:8pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Ve výchozím nastavení se "
+"online <a href=\"http://php.net\"><span style=\" text-decoration: underline; "
+"color:#0000ff;\">dokumentace k PHP</span></a> používá vzdáleně. Alternativně "
+"můžete nastavit umístění na lokální kopii dokumentace v jazyce podle vašeho "
+"výběru. Ujistěte se, že jste si stáhli balíček <span style=\" font-style:"
+"italic;\">\"Mnoho HTML souborů\"</span>.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QLabel, PhpDocLocationLabel)
 #: docs/phpdocsconfig.ui:57
@@ -88,7 +103,7 @@ msgstr "Dokumentace PHP"
 #: docs/phpdocssettings.kcfg:10
 #, kde-format
 msgid "Specifies the location of the PHP documentation to use."
-msgstr ""
+msgstr "Určuje umístění dokumentace k PHP, která se má použít."
 
 #. i18n: ectx: tooltip, entry (phpDocLocation), group (PHP Documentation)
 #: docs/phpdocssettings.kcfg:13
@@ -99,6 +114,11 @@ msgid ""
 "contains the\n"
 "                 PHP documentation in HTML format with many files."
 msgstr ""
+"Umístění dokumentace k PHP, kterou chcete použít. Můžete použít buď "
+"vzdálené\n"
+"                 umístění, jako je https://php.net, nebo místní adresář, "
+"který obsahuje\n"
+"                 dokumentaci k PHP ve formátu HTML s mnoha soubory."
 
 #. i18n: ectx: whatsthis, entry (phpDocLocation), group (PHP Documentation)
 #: docs/phpdocssettings.kcfg:15
@@ -107,6 +127,9 @@ msgid ""
 "Make sure local copies are downloaded in HTML format with many files.\n"
 "        "
 msgstr ""
+"Ujistěte se, že jsou místní kopie staženy ve formátu HTML a že obsahují "
+"mnoho souborů.\n"
+"       "
 
 #: docs/phpdocumentationwidget.cpp:56
 #, kde-format
@@ -116,17 +139,17 @@ msgstr "...načítá se dokumentace..."
 #: duchain/builders/contextbuilder.cpp:397
 #, kde-format
 msgid "Circular inheritance of %1 and %2"
-msgstr ""
+msgstr "Cyklická dědičnost proměnných %1 a %2"
 
 #: duchain/builders/declarationbuilder.cpp:321
 #, kde-format
 msgid "Access type for interface method %1 must be omitted."
-msgstr ""
+msgstr "Typ přístupu pro metodu rozhraní %1 musí být vynechán."
 
 #: duchain/builders/declarationbuilder.cpp:325
 #, kde-format
 msgid "Interface function %1 cannot contain body."
-msgstr ""
+msgstr "Funkce rozhraní %1 nesmí obsahovat tělo."
 
 #: duchain/builders/declarationbuilder.cpp:337
 #, kde-format
@@ -134,21 +157,23 @@ msgid ""
 "Class %1 contains abstract method %2 and must therefore be declared abstract "
 "or implement the method."
 msgstr ""
+"Třída %1 obsahuje abstraktní metodu %2, a proto musí být deklarována jako "
+"abstraktní nebo musí tuto metodu implementovat."
 
 #: duchain/builders/declarationbuilder.cpp:343
 #, kde-format
 msgid "Abstract function %1 cannot contain body."
-msgstr ""
+msgstr "Abstraktní funkce %1 nesmí obsahovat tělo."
 
 #: duchain/builders/declarationbuilder.cpp:346
 #, kde-format
 msgid "Cannot use the final modifier on an abstract class member."
-msgstr ""
+msgstr "Finální modifikátor nelze použít u člena abstraktní třídy."
 
 #: duchain/builders/declarationbuilder.cpp:356
 #, kde-format
 msgid "Non-abstract method %1 must contain body."
-msgstr ""
+msgstr "Metoda %1, která není abstraktní, musí obsahovat tělo."
 
 #: duchain/builders/declarationbuilder.cpp:374
 #, kde-format
@@ -166,52 +191,57 @@ msgid ""
 "Trait method %1 has not been applied, because there are collisions with "
 "other trait methods on %2"
 msgstr ""
+"Metoda %1 v balíčku nebyla použita, protože dochází ke kolizím s jinými "
+"metodami %2 v balíčku"
 
 #: duchain/builders/declarationbuilder.cpp:577
 #, kde-format
 msgid "Cannot redeclare private property %1 from this context."
-msgstr ""
+msgstr "V tomto kontextu nelze znovu deklarovat privátní vlastnost %1."
 
 #: duchain/builders/declarationbuilder.cpp:583
 #, kde-format
 msgid "Cannot redeclare protected property %1 from this context."
-msgstr ""
+msgstr "Z tohoto kontextu nelze znovu deklarovat chráněnou vlastnost %1."
 
 #: duchain/builders/declarationbuilder.cpp:616
 #, kde-format
 msgid "Traits cannot have constants."
-msgstr ""
+msgstr "Balíčky metod nemohou obsahovat konstanty."
 
 #: duchain/builders/declarationbuilder.cpp:657
 #, kde-format
 msgid ""
 "Only booleans, ints, floats and strings are allowed for class constants."
 msgstr ""
+"Jako konstanty třídy jsou povoleny pouze logické hodnoty, celá čísla, čísla "
+"s plovoucí desetinnou čárkou a řetězce."
 
 #: duchain/builders/declarationbuilder.cpp:709
 #, kde-format
 msgid "Cannot use 'final' as method modifier"
-msgstr ""
+msgstr "Nelze použít 'final' jako modifikátor metody"
 
 #: duchain/builders/declarationbuilder.cpp:712
 #, kde-format
 msgid "Cannot use 'static' as method modifier"
-msgstr ""
+msgstr "Nelze použít 'static' jako modifikátor metody"
 
 #: duchain/builders/declarationbuilder.cpp:760
 #, kde-format
 msgid "Default value for parameters with a class type hint can only be NULL."
 msgstr ""
+"Výchozí hodnota parametrů s typovým označením třídy může být pouze NULL."
 
 #: duchain/builders/declarationbuilder.cpp:763
 #, kde-format
 msgid "Following parameters must have a default value assigned."
-msgstr ""
+msgstr "Následujícím parametrům musí být přiřazena výchozí hodnota."
 
 #: duchain/builders/declarationbuilder.cpp:870
 #, kde-format
 msgid "Cannot redeclare PHP internal %1."
-msgstr ""
+msgstr "Nelze znovu deklarovat interní proměnnou PHP %1."
 
 #: duchain/builders/declarationbuilder.cpp:873
 #, kde-format
@@ -220,11 +250,15 @@ msgid ""
 "be incompatible, to improve maintainability consider using accessor methods "
 "in traits instead."
 msgstr ""
+"%1 a %2 definují stejnou vlastnost (%3) ve složení %1. To může být "
+"nekompatibilní; pro snazší údržbu zvažte místo toho použití přístupových "
+"metod v balíčcích metod."
 
 #: duchain/builders/declarationbuilder.cpp:881
 #, kde-format
 msgid "Cannot redeclare %1, already declared in %2 on line %3."
 msgstr ""
+"Nelze znovu deklarovat %1, protože již bylo deklarováno v %2 na řádku %3."
 
 #: duchain/builders/declarationbuilder.cpp:967
 #, kde-format
@@ -232,21 +266,23 @@ msgid ""
 "Class %1 contains %2 abstract methods and must therefore be declared "
 "abstract or implement the remaining methods."
 msgstr ""
+"Třída %1 obsahuje %2 abstraktní metody, a proto musí být deklarována jako "
+"abstraktní nebo musí implementovat zbývající metody."
 
 #: duchain/builders/declarationbuilder.cpp:974
 #, kde-format
 msgid "Cannot re-assign $this."
-msgstr ""
+msgstr "Nelze znovu přiřadit $this."
 
 #: duchain/builders/declarationbuilder.cpp:1410
 #, kde-format
 msgid "The use statement with non-compound name '%1' has no effect."
-msgstr ""
+msgstr "Příkaz use s nesloženým názvem '%1' nemá žádný účinek."
 
 #: duchain/builders/declarationbuilder.cpp:1434
 #, kde-format
 msgid "Cannot use '%1' as '%2' because the name is already in use."
-msgstr ""
+msgstr "Nelze použít '%1' jako '%2', protože tento název je již obsazen."
 
 #: duchain/builders/usebuilder.cpp:191
 #, kde-format
@@ -256,29 +292,29 @@ msgstr "Používání %1 je zastaralé."
 #: duchain/builders/usebuilder.cpp:193
 #, kde-format
 msgid "Declaration not found: %1"
-msgstr ""
+msgstr "Deklarace nenalezena: %1"
 
 #: duchain/declarations/traitmemberaliasdeclaration.cpp:55
 #: duchain/declarations/traitmethodaliasdeclaration.cpp:88
 #, kde-format
 msgid "Lost trait alias %1"
-msgstr ""
+msgstr "Ztracený alias balíčku metod %1"
 
 #: duchain/navigation/declarationnavigationcontext.cpp:113
 #: duchain/navigation/declarationnavigationcontext.cpp:126
 #, kde-format
 msgid "Use of %1 from %2<br />"
-msgstr ""
+msgstr "Použití %1 z %2<br />"
 
 #: duchain/navigation/declarationnavigationcontext.cpp:136
 #, kde-format
 msgid "Broken member alias trait."
-msgstr ""
+msgstr "Porušený člen aliasu balíčku metod."
 
 #: duchain/navigation/declarationnavigationcontext.cpp:151
 #, kde-format
 msgid "PHP internal"
-msgstr ""
+msgstr "Interní PHP"
 
 #: duchain/navigation/declarationnavigationcontext.cpp:161
 #, kde-format
@@ -289,32 +325,32 @@ msgstr "Konstanta"
 #: duchain/navigation/magicconstantnavigationcontext.cpp:47
 #, kde-format
 msgid "magic constant"
-msgstr ""
+msgstr "magická konstanta"
 
 #: duchain/navigation/magicconstantnavigationcontext.cpp:62
 #, kde-format
 msgid "empty (not inside a class)"
-msgstr ""
+msgstr "prázdné (není uvnitř třídy)"
 
 #: duchain/navigation/magicconstantnavigationcontext.cpp:81
 #, kde-format
 msgid "empty (not inside a method)"
-msgstr ""
+msgstr "prázdné (není uvnitř metody)"
 
 #: duchain/navigation/magicconstantnavigationcontext.cpp:91
 #, kde-format
 msgid "empty (not inside a function)"
-msgstr ""
+msgstr "prázdné (není uvnitř funkce)"
 
 #: duchain/navigation/magicconstantnavigationcontext.cpp:100
 #, kde-format
 msgid "empty (not inside a namespace)"
-msgstr ""
+msgstr "prázdné (není uvnitř jmenného prostoru)"
 
 #: duchain/navigation/magicconstantnavigationcontext.cpp:104
 #, kde-format
 msgid "current value: %1"
-msgstr "Současná hodnota: %1"
+msgstr "současná hodnota: %1"
 
 #: duchain/types/indexedcontainer.cpp:78
 #, kde-format

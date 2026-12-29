@@ -2,31 +2,34 @@
 # This file is distributed under the same license as the PACKAGE package.
 # SPDX-FileCopyrightText: 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2025, 2026 Vít Pelčák <vit@pelcak.org>
 # Vit Pelcak <vit@pelcak.org>, 2021, 2022, 2023.
+# SPDX-FileCopyrightText: 2026 Libor Filípek <libor.filipek@gmail.com>
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: umbrello\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 00:16+0000\n"
-"PO-Revision-Date: 2026-02-27 21:19+0100\n"
-"Last-Translator:  Vít Pelčák <vit@pelcak.org>\n"
+"PO-Revision-Date: 2026-12-28 01:43+0100\n"
+"Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Lokalize 25.12.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Tomáš Němec, Lukáš Tinkl, Radek Malčic,Klára Cihlářová"
+msgstr "Tomáš Němec,Lukáš Tinkl,Radek Malčic,Klára Cihlářová,Libor Filípek"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
-msgstr "borg.dax@quick.cz,lukas@kde.org,malcic@atlas.cz,koty@seznam.cz"
+msgstr ""
+"borg.dax@quick.cz,lukas@kde.org,malcic@atlas.cz,koty@seznam.cz,libor."
+"filipek@gmail.com"
 
 #: basictypes.cpp:190
 #, kde-format
@@ -71,12 +74,12 @@ msgstr "Diagram nasazení"
 #: basictypes.cpp:206
 #, kde-format
 msgid "Entity Relationship Diagram"
-msgstr ""
+msgstr "Diagram vztahů mezi entitami"
 
 #: basictypes.cpp:208
 #, kde-format
 msgid "Object Diagram"
-msgstr ""
+msgstr "Objektový diagram"
 
 #: basictypes.cpp:210
 #, kde-format
@@ -151,7 +154,7 @@ msgstr "Realizace"
 #: basictypes.cpp:352
 #, kde-format
 msgid "Uni Association"
-msgstr ""
+msgstr "Unikátní asociace"
 
 #: basictypes.cpp:354 worktoolbar.cpp:334
 #, kde-format
@@ -177,12 +180,12 @@ msgstr "Výjimka"
 #: basictypes.cpp:362 worktoolbar.cpp:390
 #, kde-format
 msgid "Category to Parent"
-msgstr ""
+msgstr "Kategorie na nadřazený"
 
 #: basictypes.cpp:364 worktoolbar.cpp:391
 #, kde-format
 msgid "Child to Category"
-msgstr ""
+msgstr "Podřazený na kategorii"
 
 #: basictypes.cpp:366 worktoolbar.cpp:341
 #, kde-format
@@ -197,7 +200,7 @@ msgstr "Neznámé"
 #: basictypes.cpp:370
 #, kde-format
 msgid "? AssociationType ?"
-msgstr ""
+msgstr "? Typ asociace ?"
 
 #: clipboard/umlclipboard.cpp:753
 #, kde-format
@@ -231,27 +234,27 @@ msgstr "Odstranit diagram %1"
 #: cmds/cmdsetstereotype.cpp:21
 #, kde-format
 msgid "Set stereotype : %1 to %2"
-msgstr ""
+msgstr "Nastavit stereotyp: %1 na %2"
 
 #: cmds/cmdsetvisibility.cpp:22
 #, kde-format
 msgid "Change visibility : %1"
-msgstr ""
+msgstr "Změnit viditelnost : %1"
 
 #: cmds/generic/cmdcreateumlobject.cpp:28 object_factory.cpp:178
 #, kde-format
 msgid "Create UML object : %1"
-msgstr ""
+msgstr "Vytvořit objekt UML: %1"
 
 #: cmds/generic/cmdremoveumlobject.cpp:25
 #, kde-format
 msgid "Remove UML object : %1"
-msgstr ""
+msgstr "Odstranit objekt UML: %1"
 
 #: cmds/generic/cmdrenameumlobject.cpp:20
 #, kde-format
 msgid "Rename object : %1 to %2"
-msgstr ""
+msgstr "Přejmenovat objekt: %1 na %2"
 
 #: cmds/widget/cmdchangefillcolor.cpp:21
 #, kde-format
@@ -276,7 +279,7 @@ msgstr "Změnit šířku čáry : %1"
 #: cmds/widget/cmdchangemultiplicity.cpp:21
 #, kde-format
 msgid "Change multiplicity : %1 to %2"
-msgstr ""
+msgstr "Změnit násobnost: %1 na %2"
 
 #: cmds/widget/cmdchangetextcolor.cpp:21
 #, kde-format
@@ -301,7 +304,7 @@ msgstr "Změnit vlastnost vzhledu : %1"
 #: cmds/widget/cmdcreatewidget.cpp:29 cmds/widget/cmdcreatewidget.cpp:52
 #, kde-format
 msgid "Create widget : %1"
-msgstr ""
+msgstr "Vytvořit widget: %1"
 
 #: cmds/widget/cmdmovewidget.cpp:21
 #, kde-format
@@ -321,12 +324,12 @@ msgstr "Změnit velikost widgetu : %1"
 #: cmds/widget/cmdsetname.cpp:21
 #, kde-format
 msgid "Set name : %1 to %2"
-msgstr ""
+msgstr "Nastavit název: %1 na %2"
 
 #: cmds/widget/cmdsettxt.cpp:25
 #, kde-format
 msgid "Set text : %1 to %2"
-msgstr ""
+msgstr "Nastavit text: %1 na %2"
 
 #: codegenerators/codegenerator.cpp:524
 #, kde-format
@@ -397,28 +400,28 @@ msgstr "Přidružení jsou vložené"
 #: codegenerators/cpp/cppcodegenerationform.cpp:56
 #, kde-format
 msgid "Accessors are public"
-msgstr ""
+msgstr "Přidružení jsou veřejné"
 
 #: codegenerators/cpp/cppcodegenerationform.cpp:60
 #, kde-format
 msgid "Create getters with 'get' prefix"
-msgstr ""
+msgstr "Vytvořte gettery s prefixem 'get'"
 
 #: codegenerators/cpp/cppcodegenerationform.cpp:64
 #, kde-format
 msgid "Remove prefix '[a-zA-Z]_' from accessor method names"
-msgstr ""
+msgstr "Odstranit prefix '[a-zA-Z]_' z názvů přidružených metod"
 
 #. i18n: ectx: label, entry (accessorMethodsStartWithUpperCase), group (CPP Code Generation)
 #: codegenerators/cpp/cppcodegenerationform.cpp:68 umbrello.kcfg:558
 #, kde-format
 msgid "Accessor methods start with capital letters"
-msgstr ""
+msgstr "Přidružené metody začínají velkými písmeny"
 
 #: codegenerators/cpp/cppcodegenerationform.cpp:72
 #, kde-format
 msgid "Use '\\' as documentation tag instead of '@'"
-msgstr ""
+msgstr "Jako značku pro dokumentaci použít '\\' místo '@'"
 
 #. i18n: ectx: property (text), widget (QLabel, ui_textLabelTitle)
 #: codegenerators/cpp/cppcodegenerationformbase.ui:31
@@ -676,7 +679,7 @@ msgstr "qstring.h"
 #: codegenerators/cpp/cppcodegenerationformbase.ui:504
 #, kde-format
 msgid "Class name"
-msgstr "Název třídy:"
+msgstr "Název třídy"
 
 #. i18n: ectx: property (text), widget (QLabel, ui_textLabelIncludeFile)
 #: codegenerators/cpp/cppcodegenerationformbase.ui:514
@@ -841,7 +844,7 @@ msgstr "Chráněný"
 #: codegenerators/ruby/rubycodegenerationformbase.ui:162
 #, kde-format
 msgid "From Parent Object"
-msgstr "Z rodičovského objektu"
+msgstr "Z nadřazeného objektu"
 
 #. i18n: ectx: property (text), widget (QLabel, ui_textLabelAssocFieldScope)
 #. i18n: ectx: property (text), widget (QLabel, textLabel1_3_2)
@@ -859,7 +862,7 @@ msgstr "Výchozí rozsah asociace pole:"
 #: codegenerators/ruby/rubycodegenerationformbase.ui:203
 #, kde-format
 msgid "From Parent Role"
-msgstr "Z rodičovské úlohy"
+msgstr "Z nadřazené úlohy"
 
 #. i18n: ectx: property (text), widget (QLabel, ui_textLabelTitle)
 #: codegenerators/d/dcodegenerationformbase.ui:318
@@ -974,7 +977,7 @@ msgid ""
 msgstr ""
 "Složka nemohla být vytvořena.\n"
 "Ujistěte se prosím, že máte oprávnění zapisovat do nadřazené složky nebo "
-"vyberte jiný platnou složku."
+"vyberte jinou platnou složku."
 
 #: codegenwizard/codegenoptionspage.cpp:272
 #, kde-format
@@ -1307,7 +1310,7 @@ msgstr "Přeskočeno"
 #: codeimpwizard/codeimpstatuspage.cpp:335
 #, kde-format
 msgid "Cannot open file!"
-msgstr "Soubor nelze otevřít."
+msgstr "Soubor nelze otevřít!"
 
 #: codegenwizard/codegenstatuspage.cpp:224
 #, kde-format
@@ -1335,13 +1338,13 @@ msgstr "Třída"
 #: codegenwizard/codegenstatuspage.ui:59 codeimpwizard/codeimpstatuspage.ui:117
 #, kde-format
 msgid "Logger"
-msgstr ""
+msgstr "Záznamník"
 
 #. i18n: ectx: property (text), widget (QPushButton, ui_pushButtonClear)
 #: codegenwizard/codegenstatuspage.ui:78 codeimpwizard/codeimpstatuspage.ui:143
 #, kde-format
 msgid "Clear"
-msgstr "Vyprázdnit"
+msgstr "Vymazat"
 
 #. i18n: ectx: property (text), widget (QPushButton, ui_pushButtonExport)
 #: codegenwizard/codegenstatuspage.ui:91 codeimpwizard/codeimpstatuspage.ui:156
@@ -1493,7 +1496,7 @@ msgstr ""
 #: codeimpwizard/codeimpstatuspage.cpp:152
 #, kde-format
 msgid "Import Done"
-msgstr ""
+msgstr "Import dokončen"
 
 #: codeimpwizard/codeimpstatuspage.cpp:155
 #, kde-format
@@ -1508,7 +1511,7 @@ msgstr "Import selhal"
 #: codeimpwizard/codeimpstatuspage.cpp:167
 #, kde-format
 msgid "importing file ..."
-msgstr "Importuji soubor ..."
+msgstr "importování souboru ..."
 
 #: codeimpwizard/codeimpstatuspage.cpp:230
 #, kde-format
@@ -1551,7 +1554,7 @@ msgstr "Zastavit"
 #: codeimpwizard/codeimpthread.cpp:47
 #, kde-format
 msgid "Importing file: %1"
-msgstr "Importuji soubor: %1"
+msgstr "Importování souboru: %1"
 
 #: codeimpwizard/codeimpthread.cpp:51
 #, kde-format
@@ -1667,7 +1670,7 @@ msgstr "&Normální aktivita"
 #: dialogs/activitydialog.cpp:181
 #, kde-format
 msgid "&Invoke action "
-msgstr "Vyvolat č&innost"
+msgstr "Vyvolat č&innost "
 
 #: dialogs/activitydialog.cpp:184
 #, kde-format
@@ -2138,7 +2141,7 @@ msgstr "Atribut"
 #: dialogs/finddialog.ui:131
 #, kde-format
 msgid "Search Term:"
-msgstr ""
+msgstr "Vyhledat výraz:"
 
 #: dialogs/multipagedialogbase.cpp:67
 #, kde-format
@@ -2344,7 +2347,7 @@ msgstr "Název:"
 #: menus/widgetbasepopupmenu.cpp:102 menus/widgetbasepopupmenu.cpp:729
 #, kde-format
 msgid "Stereotype"
-msgstr "Stereotyp:"
+msgstr "Stereotyp"
 
 #: dialogs/pages/associationgeneralpage.cpp:116
 #, kde-format
@@ -3663,7 +3666,7 @@ msgstr "Kaskáda"
 #: dialogs/umlforeignkeyconstraintdialog.cpp:270
 #, kde-format
 msgid "Set Null"
-msgstr ""
+msgstr "Nastavit prázdné"
 
 #: dialogs/umlforeignkeyconstraintdialog.cpp:271
 #, kde-format
@@ -4274,12 +4277,12 @@ msgstr ""
 #: main.cpp:166
 #, kde-format
 msgid "import files from directory <dir>"
-msgstr "Importovat soubory z adresáře <dir>"
+msgstr "importovat soubory z adresáře <dir>"
 
 #: main.cpp:168
 #, kde-format
 msgid "set language"
-msgstr ""
+msgstr "nastavit jazyk"
 
 #: menus/associationwidgetpopupmenu.cpp:41
 #, kde-format
@@ -4365,7 +4368,7 @@ msgstr "Přijmout časovou událost"
 #: menus/listpopupmenu.cpp:145 menus/listpopupmenu.cpp:218
 #, kde-format
 msgid "Activity..."
-msgstr "Aktivita"
+msgstr "Aktivita..."
 
 #: menus/listpopupmenu.cpp:146 worktoolbar.cpp:376
 #, kde-format
@@ -4446,7 +4449,7 @@ msgstr ""
 #: menus/listpopupmenu.cpp:174
 #, kde-format
 msgid "Edit combined state"
-msgstr "Upravit kombinovaný stav..."
+msgstr "Upravit kombinovaný stav"
 
 #: menus/listpopupmenu.cpp:175 worktoolbar.cpp:379
 #, kde-format
@@ -4844,7 +4847,7 @@ msgstr ""
 #: menus/umlscenepopupmenu.cpp:53
 #, kde-format
 msgid "Clear Diagram"
-msgstr "Vyčistit diagram"
+msgstr "Vymazat diagram"
 
 #: menus/umlscenepopupmenu.cpp:57
 #, kde-format
@@ -4960,7 +4963,7 @@ msgstr "Přesunout dolů"
 #, kde-format
 msgctxt "clear note"
 msgid "Clear"
-msgstr "Vyprázdnit"
+msgstr "Vymazat"
 
 #: menus/widgetbasepopupmenu.cpp:332 menus/widgetbasepopupmenu.cpp:442
 #: menus/widgetbasepopupmenu.cpp:471 menus/widgetbasepopupmenu.cpp:514
@@ -4992,7 +4995,7 @@ msgstr ""
 #, kde-format
 msgctxt "clear precondition"
 msgid "Clear"
-msgstr "Vyprázdnit"
+msgstr "Vymazat"
 
 #: menus/widgetbasepopupmenu.cpp:461
 #, kde-format
@@ -5003,7 +5006,7 @@ msgstr ""
 #, kde-format
 msgctxt "clear combined fragment"
 msgid "Clear"
-msgstr "Vyprázdnit"
+msgstr "Vymazat"
 
 #: menus/widgetbasepopupmenu.cpp:481 menus/widgetbasepopupmenu.cpp:484
 #, kde-format
@@ -5127,12 +5130,12 @@ msgstr "nová_entita"
 #: model_utils.cpp:571
 #, kde-format
 msgid "new_entity_attribute"
-msgstr "Nový atribut entity"
+msgstr "nový_atribut_entity"
 
 #: model_utils.cpp:572
 #, kde-format
 msgid "new_entity_constraint"
-msgstr "Nová mez entity"
+msgstr "nová_mez_entity"
 
 #: model_utils.cpp:573
 #, kde-format
@@ -5197,7 +5200,7 @@ msgstr "nová_role"
 #: model_utils.cpp:585
 #, kde-format
 msgid "new_stereotype"
-msgstr "Nový stereotyp"
+msgstr "nový_stereotyp"
 
 #: model_utils.cpp:586 umlmodel/umlcanvasobject.cpp:194
 #, kde-format
@@ -5317,7 +5320,7 @@ msgstr ""
 #: model_utils.cpp:629 umlwidgets/widget_utils.cpp:888
 #, kde-format
 msgid "New node"
-msgstr ""
+msgstr "Nový uzel"
 
 #: model_utils.cpp:630
 #, kde-format
@@ -5332,7 +5335,7 @@ msgstr ""
 #: model_utils.cpp:632 umlwidgets/widget_utils.cpp:894
 #, kde-format
 msgid "New port"
-msgstr ""
+msgstr "Nový port"
 
 #: model_utils.cpp:633
 #, kde-format
@@ -5864,7 +5867,7 @@ msgstr "Uloženo"
 #: models/objectsmodel.cpp:86
 #, kde-format
 msgid "Parent"
-msgstr "Rodič"
+msgstr "Nadřazené"
 
 #: models/objectsmodel.cpp:88
 #, kde-format
@@ -5982,12 +5985,12 @@ msgstr "Chyba v asociaci"
 #: toolbarstatemessages.cpp:340
 #, kde-format
 msgid "destroy"
-msgstr ""
+msgstr "zničit"
 
 #: toolbarstateother.cpp:277
 #, kde-format
 msgid "Enter Activity Name"
-msgstr "Zadejte název aktivity:"
+msgstr "Zadejte název aktivity"
 
 #: toolbarstateother.cpp:278 umlwidgets/statewidget.cpp:592
 #: umlwidgets/widget_utils.cpp:824
@@ -6049,7 +6052,7 @@ msgstr ""
 #: toolbarstateother.cpp:306
 #, kde-format
 msgid "Enter State Name"
-msgstr "Zadejte název stavu:"
+msgstr "Zadejte název stavu"
 
 #: toolbarstateother.cpp:307 umlwidgets/widget_utils.cpp:851
 #, kde-format
@@ -7300,7 +7303,7 @@ msgstr "&Diagram třídy..."
 #: umlapp.cpp:463
 #, kde-format
 msgid "&Object Diagram..."
-msgstr ""
+msgstr "&Objektový diagram..."
 
 #: umlapp.cpp:470
 #, kde-format
@@ -7340,12 +7343,12 @@ msgstr "Diagram &nasazení..."
 #: umlapp.cpp:512
 #, kde-format
 msgid "&Entity Relationship Diagram..."
-msgstr ""
+msgstr "Diagram vztahů mezi &entitami..."
 
 #: umlapp.cpp:518
 #, kde-format
 msgid "&Clear Diagram"
-msgstr "V&yčistit diagram"
+msgstr "V&ymazat diagram"
 
 #: umlapp.cpp:522
 #, kde-format
@@ -7427,7 +7430,7 @@ msgstr "Diagram panelu nástrojů"
 #: umlapp.cpp:934 umlapp.cpp:1151 umlapp.cpp:1189
 #, kde-format
 msgid "Opening file..."
-msgstr "Otevírám soubor..."
+msgstr "Otevírání souboru..."
 
 #: umlapp.cpp:985 umlapp.cpp:1056 umlapp.cpp:1220 umldoc.cpp:437 umldoc.cpp:460
 #: umldoc.cpp:3409
@@ -7438,7 +7441,7 @@ msgstr "Nepojmenovaný"
 #: umlapp.cpp:1133
 #, kde-format
 msgid "Creating new document..."
-msgstr "Vytvářím nový dokument..."
+msgstr "Vytváření nového dokumentu..."
 
 #: umlapp.cpp:1158
 #, kde-format
@@ -7469,12 +7472,12 @@ msgstr ""
 #: umlapp.cpp:1219
 #, kde-format
 msgid "Saving file..."
-msgstr "Ukládám soubor..."
+msgstr "Ukládání souboru..."
 
 #: umlapp.cpp:1236
 #, kde-format
 msgid "Saving file with a new filename..."
-msgstr "Ukládám soubor pod novým názvem..."
+msgstr "Ukládání souboru pod novým názvem..."
 
 #: umlapp.cpp:1241 umlviewimageexporter.cpp:172
 #, kde-format
@@ -7513,7 +7516,7 @@ msgstr "Přepsat"
 #: umlapp.cpp:1287
 #, kde-format
 msgid "Closing file..."
-msgstr "Uzavírám soubor..."
+msgstr "Uzavírání souboru..."
 
 #: umlapp.cpp:1298
 #, kde-format
@@ -7523,7 +7526,7 @@ msgstr ""
 #: umlapp.cpp:1304
 #, kde-format
 msgid "'%1': %2 found"
-msgstr ""
+msgstr "'%1': %2 nalezeno"
 
 #: umlapp.cpp:1360
 #, kde-format
@@ -7543,22 +7546,22 @@ msgstr "Vytisknout %1"
 #: umlapp.cpp:1412
 #, kde-format
 msgid "Exiting..."
-msgstr "Ukončuji..."
+msgstr "Ukončování..."
 
 #: umlapp.cpp:1483
 #, kde-format
 msgid "Cutting selection..."
-msgstr "Vyjímám výběr..."
+msgstr "Vyjímání výběru..."
 
 #: umlapp.cpp:1506
 #, kde-format
 msgid "Copying selection to clipboard..."
-msgstr "Kopíruji výběr do schránky..."
+msgstr "Kopírování výběru do schránky..."
 
 #: umlapp.cpp:1518
 #, kde-format
 msgid "Inserting clipboard contents..."
-msgstr "Vkládám obsah schránky..."
+msgstr "Vkládání obsahu schránky..."
 
 #: umlapp.cpp:1523
 #, kde-format
@@ -7761,12 +7764,12 @@ msgstr "Nastala chyba při odesílání: %1"
 #: umldoc.cpp:1526
 #, kde-format
 msgid "use case diagram"
-msgstr "Diagram případů užití"
+msgstr "diagram případů užití"
 
 #: umldoc.cpp:1529
 #, kde-format
 msgid "class diagram"
-msgstr "Diagram třídy"
+msgstr "diagram třídy"
 
 #: umldoc.cpp:1532
 #, kde-format
@@ -7776,12 +7779,12 @@ msgstr "sekvenční diagram"
 #: umldoc.cpp:1535
 #, kde-format
 msgid "communication diagram"
-msgstr "Diagram komunikace"
+msgstr "diagram komunikace"
 
 #: umldoc.cpp:1538
 #, kde-format
 msgid "object diagram"
-msgstr ""
+msgstr "objektový diagram"
 
 #: umldoc.cpp:1541
 #, kde-format
@@ -7791,22 +7794,22 @@ msgstr "stavový diagram"
 #: umldoc.cpp:1544
 #, kde-format
 msgid "activity diagram"
-msgstr "Diagram aktivit"
+msgstr "diagram aktivit"
 
 #: umldoc.cpp:1547
 #, kde-format
 msgid "component diagram"
-msgstr "Diagram komponent"
+msgstr "diagram komponent"
 
 #: umldoc.cpp:1550
 #, kde-format
 msgid "deployment diagram"
-msgstr "Diagram nasazení"
+msgstr "diagram nasazení"
 
 #: umldoc.cpp:1553
 #, kde-format
 msgid "entity relationship diagram"
-msgstr ""
+msgstr "diagram vztahů mezi entitami"
 
 #: umldoc.cpp:1623
 #, kde-format
@@ -7864,7 +7867,7 @@ msgstr "Použít název"
 #: umldoc.cpp:1759
 #, kde-format
 msgid "Enter New Name"
-msgstr "Zadejte nový název:"
+msgstr "Zadejte nový název"
 
 #: umldoc.cpp:2309
 #, kde-format
@@ -7874,7 +7877,7 @@ msgstr ""
 #: umldoc.cpp:2473
 #, kde-format
 msgid "Setting up the document..."
-msgstr "Nastavuji dokument..."
+msgstr "Nastavování dokumentu..."
 
 #: umldoc.cpp:2502
 #, kde-format
@@ -8060,7 +8063,7 @@ msgstr "&Název artefaktu:"
 #: umlmodel/umlobject.cpp:1236
 #, kde-format
 msgid "Association &name:"
-msgstr "&Název asociace"
+msgstr "&Název asociace:"
 
 #: umlmodel/umlobject.cpp:1239
 #, kde-format
@@ -8473,7 +8476,7 @@ msgstr ""
 #: umlwidgets/statewidget.cpp:593
 #, kde-format
 msgid "Enter Activity"
-msgstr "Zadejte aktivitu:"
+msgstr "Zadejte aktivitu"
 
 #: umlwidgets/statusbartoolbutton.cpp:108
 #, kde-format
@@ -8521,12 +8524,12 @@ msgstr ""
 #: umlwidgets/widget_utils.cpp:826
 #, kde-format
 msgid "new artifact"
-msgstr ""
+msgstr "nový artefakt"
 
 #: umlwidgets/widget_utils.cpp:827
 #, kde-format
 msgid "new association"
-msgstr ""
+msgstr "nová asociace"
 
 #: umlwidgets/widget_utils.cpp:828
 #, kde-format
@@ -8551,22 +8554,22 @@ msgstr ""
 #: umlwidgets/widget_utils.cpp:832
 #, kde-format
 msgid "new component"
-msgstr ""
+msgstr "nová komponenta"
 
 #: umlwidgets/widget_utils.cpp:833
 #, kde-format
 msgid "new datatype"
-msgstr ""
+msgstr "nový datatyp"
 
 #: umlwidgets/widget_utils.cpp:834
 #, kde-format
 msgid "new entity"
-msgstr ""
+msgstr "nová entita"
 
 #: umlwidgets/widget_utils.cpp:835
 #, kde-format
 msgid "new enum"
-msgstr ""
+msgstr "nový výčet"
 
 #: umlwidgets/widget_utils.cpp:836
 #, kde-format
@@ -8596,12 +8599,12 @@ msgstr "nová zpráva"
 #: umlwidgets/widget_utils.cpp:841
 #, kde-format
 msgid "new node"
-msgstr ""
+msgstr "nový uzel"
 
 #: umlwidgets/widget_utils.cpp:842
 #, kde-format
 msgid "new note"
-msgstr "Nová poznámka"
+msgstr "nová poznámka"
 
 #: umlwidgets/widget_utils.cpp:843
 #, kde-format
@@ -8621,7 +8624,7 @@ msgstr ""
 #: umlwidgets/widget_utils.cpp:846
 #, kde-format
 msgid "new pin"
-msgstr ""
+msgstr "nový pin"
 
 #: umlwidgets/widget_utils.cpp:847
 #, kde-format
@@ -8711,7 +8714,7 @@ msgstr ""
 #: umlwidgets/widget_utils.cpp:893
 #, kde-format
 msgid "New pin"
-msgstr ""
+msgstr "Nový pin"
 
 #: umlwidgets/widget_utils.cpp:895
 #, kde-format
