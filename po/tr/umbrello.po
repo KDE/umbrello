@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: umbrello\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 03:00+0000\n"
-"PO-Revision-Date: 2026-12-20 13:29+0300\n"
+"PO-Revision-Date: 2026-12-29 19:57+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -71,7 +71,7 @@ msgstr "Bileşen Diyagramı"
 #: basictypes.cpp:204
 #, kde-format
 msgid "Deployment Diagram"
-msgstr "Dağılım Diyagramı"
+msgstr "Konuşlandırma Diyagramı"
 
 #: basictypes.cpp:206
 #, kde-format
@@ -96,7 +96,7 @@ msgstr "Genelleştirme"
 #: basictypes.cpp:328 worktoolbar.cpp:340
 #, kde-format
 msgid "Aggregation"
-msgstr "Toplama"
+msgstr "Kümeleme"
 
 #: basictypes.cpp:330 worktoolbar.cpp:339
 #, kde-format
@@ -116,12 +116,12 @@ msgstr "Kendi İlişkilendirmesi"
 #: basictypes.cpp:336
 #, kde-format
 msgid "Collaboration Asynchronous Message"
-msgstr "Eşzamansız İleti İşbirliği"
+msgstr "Birlikte Çalışma Eşzamansız İletisi"
 
 #: basictypes.cpp:338
 #, kde-format
 msgid "Collaboration Synchronous Message"
-msgstr "Eşzamanlı İleti İşbirliği"
+msgstr "Birlikte Çalışma Eşzamanlı İletisi"
 
 #: basictypes.cpp:340
 #, kde-format
@@ -131,12 +131,12 @@ msgstr "Sıralama İletisi"
 #: basictypes.cpp:342
 #, kde-format
 msgid "Collaboration Self Message"
-msgstr "Kendi İletisi İşbirliği"
+msgstr "Birlikte Çalışma Kendine İletisi"
 
 #: basictypes.cpp:344
 #, kde-format
 msgid "Sequence Self Message"
-msgstr "Kendi İletisi Sıralaması"
+msgstr "Sıralama Kendine İletisi"
 
 #: basictypes.cpp:346 worktoolbar.cpp:333
 #, kde-format
@@ -281,7 +281,7 @@ msgstr "Çizgi genişliğini değiştir: %1"
 #: cmds/widget/cmdchangemultiplicity.cpp:21
 #, kde-format
 msgid "Change multiplicity : %1 to %2"
-msgstr "Çeşitliliği değiştir: %1 → %2 olarak"
+msgstr "Çokluğu değiştir: “%1 → %2”"
 
 #: cmds/widget/cmdchangetextcolor.cpp:21
 #, kde-format
@@ -418,7 +418,7 @@ msgstr "Erişimci yöntemi adlarından “[a-zA-Z]_” önekini kaldır"
 #: codegenerators/cpp/cppcodegenerationform.cpp:68 umbrello.kcfg:558
 #, kde-format
 msgid "Accessor methods start with capital letters"
-msgstr "Erişimci yöntemleri BÜYÜK harfle başlar"
+msgstr "Erişimci yöntemleri büyük harfle başlar"
 
 #: codegenerators/cpp/cppcodegenerationform.cpp:72
 #, kde-format
@@ -1007,7 +1007,7 @@ msgstr "Klasörler"
 #: codegenwizard/codegenoptionspage.ui:77
 #, kde-format
 msgid "Write all generated files to folder:"
-msgstr "Şu klasöre üretilen tüm dosyaları yaz:"
+msgstr "Üretilen tüm dosyaları şu klasöre yaz:"
 
 #. i18n: ectx: property (whatsThis), widget (QLineEdit, ui_outputDir)
 #: codegenwizard/codegenoptionspage.ui:89
@@ -1046,7 +1046,7 @@ msgstr "&Göz At…"
 #: codegenwizard/codegenoptionspage.ui:136 umbrello.kcfg:470
 #, kde-format
 msgid "Overwrite Policy"
-msgstr "Üzerine Yazma Politikası"
+msgstr "Üzerine Yazma İlkesi"
 
 #. i18n: ectx: property (text), widget (QLabel, ui_textLabelOverwritePolicy)
 #: codegenwizard/codegenoptionspage.ui:143
@@ -1108,7 +1108,7 @@ msgstr "Biçimlendirme"
 #: codegenwizard/codegenoptionspage.ui:216
 #, kde-format
 msgid "Comment Verbosity"
-msgstr "Yorum Açıklığı"
+msgstr "Yorum Ayrıntı Düzeyi"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, ui_forceDoc)
 #: codegenwizard/codegenoptionspage.ui:237
@@ -2399,7 +2399,7 @@ msgstr "Rol adı:"
 #: dialogs/pages/umlrolepropertiesbase.ui:49
 #, kde-format
 msgid "Multiplicity:"
-msgstr "Çeşitlilik:"
+msgstr "Çokluk:"
 
 #: dialogs/pages/associationrolepage.cpp:132
 #, kde-format
@@ -2587,7 +2587,7 @@ msgstr "Kısıtlamalar"
 #: dialogs/pages/classifierlistpage.cpp:133
 #, kde-format
 msgid "N&ew Constraint..."
-msgstr "&Yeni Sabit…"
+msgstr "&Yeni Kısıtlama…"
 
 #: dialogs/pages/classifierlistpage.cpp:136
 #, kde-format
@@ -2715,7 +2715,7 @@ msgstr "Stereotip, Etiketlerle"
 #: dialogs/pages/codeimportoptionspage.ui:31
 #, kde-format
 msgid "Include search paths"
-msgstr "Arama Yollarını İçer"
+msgstr "İçerme Arama Yolları"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: dialogs/pages/codeimportoptionspage.ui:43
@@ -2724,7 +2724,7 @@ msgid ""
 "Additional include search paths could be added by specifying environment "
 "variable UMBRELLO_INCPATH."
 msgstr ""
-"UMBRELLO_INCPATH çevre değişkeni belirtilerek ek arama yolları eklenebilir."
+"UMBRELLO_INCPATH ortam değişkeni belirtilerek ek arama yolları eklenebilir."
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
 #: dialogs/pages/codeimportoptionspage.ui:56
@@ -2748,7 +2748,7 @@ msgstr "Bağımlılıkları çöz (içe aktarım hızını azaltır)"
 #: dialogs/pages/codeimportoptionspage.ui:80
 #, kde-format
 msgid "Enable C++11 standard (experimental)"
-msgstr "C++11 standardını etkinleştir"
+msgstr "C++11 standardını etkinleştir (deneysel)"
 
 #: dialogs/pages/constraintlistpage.cpp:65 menus/listpopupmenu.cpp:267
 #, kde-format
@@ -2768,7 +2768,7 @@ msgstr "Yabancı Anahtar Kısıtlaması…"
 #: dialogs/pages/constraintlistpage.cpp:77 menus/listpopupmenu.cpp:157
 #, kde-format
 msgid "Check Constraint..."
-msgstr "Kısıtlamaları Denetle…"
+msgstr "Denetim Kısıtlaması…"
 
 #: dialogs/pages/defaultcodegenpolicypage.cpp:24
 #, kde-format
@@ -2941,7 +2941,7 @@ msgstr "Yeni C++/Java/Ruby üreteçlerini kullan"
 #: dialogs/pages/generaloptionpage.cpp:60
 #, kde-format
 msgid "Turn on footer and page numbers when printing"
-msgstr "Yazdırırken alt bilgi ve sayfa sayısını aç"
+msgstr "Yazdırırken alt bilgiyi ve sayfa numaralarını aç"
 
 #: dialogs/pages/generaloptionpage.cpp:64
 #, kde-format
@@ -3080,7 +3080,7 @@ msgstr "İlişkilendirmeler"
 #: dialogs/pages/uioptionspage.cpp:75
 #, kde-format
 msgid "Create new association lines as:"
-msgstr "Farklı yeni ilişkilendirme çizgileri oluştur:"
+msgstr "Yeni ilişkilendirme çizgilerini şu biçimde oluştur:"
 
 #: dialogs/pages/uioptionspage.cpp:78
 #, kde-format
@@ -3531,7 +3531,7 @@ msgstr "Benzersiz Olmayan Öznitelik Adı"
 #: dialogs/umlcheckconstraintdialog.cpp:25
 #, kde-format
 msgid "Check Constraint Properties"
-msgstr "Kısıtlama Özelliklerini Denetle"
+msgstr "Denetim Kısıtlaması Özellikleri"
 
 #: dialogs/umlcheckconstraintdialog.cpp:52
 #: dialogs/umluniqueconstraintdialog.cpp:79
@@ -4861,12 +4861,12 @@ msgstr "Kategori Türü"
 #: menus/listpopupmenu.cpp:512
 #, kde-format
 msgid "Disjoint(Specialisation)"
-msgstr "Ayrık (Uzmanlık)"
+msgstr "Ayrık (Uzmanlaştırma)"
 
 #: menus/listpopupmenu.cpp:513
 #, kde-format
 msgid "Overlapping(Specialisation)"
-msgstr "Üst Üste Binmiş (Uzmanlık)"
+msgstr "Örtüşen (Uzmanlaştırma)"
 
 #: menus/listpopupmenu.cpp:514
 #, kde-format
@@ -5051,7 +5051,7 @@ msgstr "Temizle"
 #: menus/widgetbasepopupmenu.cpp:481 menus/widgetbasepopupmenu.cpp:484
 #, kde-format
 msgid "Change Multiplicity..."
-msgstr "Çeşitliliği Değiştir…"
+msgstr "Çokluğu Değiştir…"
 
 #: menus/widgetbasepopupmenu.cpp:487
 #, kde-format
@@ -7374,7 +7374,7 @@ msgstr "&Nesne Diyagramı…"
 #: umlapp.cpp:470
 #, kde-format
 msgid "&Sequence Diagram..."
-msgstr "&Sıra Diyagramı…"
+msgstr "&Sıralama Diyagramı…"
 
 #: umlapp.cpp:476
 #, kde-format
@@ -7840,7 +7840,7 @@ msgstr "Sınıf Diyagramı"
 #: umldoc.cpp:1532
 #, kde-format
 msgid "sequence diagram"
-msgstr "sıra diyagramı"
+msgstr "sıralama diyagramı"
 
 #: umldoc.cpp:1535
 #, kde-format
@@ -8325,12 +8325,12 @@ msgstr "%1 içine diyagram kaydedilirken bir sorun oluştu"
 #: umlwidgets/associationwidget.cpp:2642
 #, kde-format
 msgid "Multiplicity"
-msgstr "Çeşitlilik"
+msgstr "Çokluk"
 
 #: umlwidgets/associationwidget.cpp:2643 umlwidgets/floatingtextwidget.cpp:350
 #, kde-format
 msgid "Enter multiplicity:"
-msgstr "Çeşitliliği gir:"
+msgstr "Çokluğu gir:"
 
 #: umlwidgets/associationwidget.cpp:2661
 #, kde-format
@@ -9090,7 +9090,7 @@ msgstr "BirleşmişParçacık"
 #: umlwidgets/widgetbase.cpp:1270 worktoolbar.cpp:362
 #, kde-format
 msgid "Datatype"
-msgstr "VeriTürü"
+msgstr "Veri Türü"
 
 #: umlwidgets/widgetbase.cpp:1276 worktoolbar.cpp:363
 #, kde-format
@@ -9105,7 +9105,7 @@ msgstr "KayanTireliÇizgi"
 #: umlwidgets/widgetbase.cpp:1282
 #, kde-format
 msgid "ForkJoin"
-msgstr "ÇatalBirleşim"
+msgstr "Çatal/Birleşim"
 
 #: umlwidgets/widgetbase.cpp:1288
 #, kde-format
