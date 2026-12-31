@@ -30,6 +30,7 @@ Name[hu]=PHP dokumentáció
 Name[it]=Documentazione PHP
 Name[ka]=PHP-ის დოკუმენტაცია
 Name[ko]=PHP 문서
+Name[lv]=PHP dokumentācija
 Name[nb]=PHP-dokumentasjon
 Name[nl]=PHP-documentatie
 Name[nn]=PHP-dokumentasjon
