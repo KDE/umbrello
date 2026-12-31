@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: umbrello\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 00:16+0000\n"
-"PO-Revision-Date: 2026-12-30 00:32+0100\n"
+"PO-Revision-Date: 2026-12-31 00:09+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -6703,67 +6703,67 @@ msgstr "Výchozí rozsah atributu přidružení"
 #: umbrello.kcfg:393
 #, kde-format
 msgid "Sets the default attribute accessor scope"
-msgstr ""
+msgstr "Nastaví výchozí rozsah přístupu k atributům"
 
 #. i18n: ectx: label, entry (forceDoc), group (Code Generation)
 #: umbrello.kcfg:404
 #, kde-format
 msgid "Force Documentation"
-msgstr ""
+msgstr "Vynutit dokumentaci"
 
 #. i18n: ectx: whatsthis, entry (forceDoc), group (Code Generation)
 #: umbrello.kcfg:405
 #, kde-format
 msgid "Enables/Disables Verbose Documentation"
-msgstr ""
+msgstr "Zapne/vypne podrobnou dokumentaci"
 
 #. i18n: ectx: label, entry (writeSectionComments), group (Code Generation)
 #: umbrello.kcfg:409
 #, kde-format
 msgid "Section Comment Policy"
-msgstr ""
+msgstr "Zásady pro komentáře sekce"
 
 #. i18n: ectx: whatsthis, entry (writeSectionComments), group (Code Generation)
 #: umbrello.kcfg:410
 #, kde-format
 msgid "Whether section comments shall be written"
-msgstr ""
+msgstr "Zda se mají psát komentáře k sekcím"
 
 #. i18n: ectx: label, entry (headingsDirectory), group (Code Generation)
 #: umbrello.kcfg:419
 #, kde-format
 msgid "Headings Directory"
-msgstr ""
+msgstr "Adresář hlaviček"
 
 #. i18n: ectx: whatsthis, entry (headingsDirectory), group (Code Generation)
 #: umbrello.kcfg:420
 #, kde-format
 msgid "The Path in which the headings are stored"
-msgstr ""
+msgstr "Cesta, ve které jsou uloženy hlavičky"
 
 #. i18n: ectx: label, entry (includeHeadings), group (Code Generation)
 #: umbrello.kcfg:424
 #, kde-format
 msgid "Include headings"
-msgstr ""
+msgstr "Zahrnout hlavičky"
 
 #. i18n: ectx: whatsthis, entry (includeHeadings), group (Code Generation)
 #: umbrello.kcfg:425
 #, kde-format
 msgid "Enables/Disables inclusion of headings"
-msgstr ""
+msgstr "Zapne/vypne zahrnutí hlaviček"
 
 #. i18n: ectx: label, entry (indentationAmount), group (Code Generation)
 #: umbrello.kcfg:429
 #, kde-format
 msgid "Indentation Amount"
-msgstr "Počet odsazení"
+msgstr "Míra odsazení"
 
 #. i18n: ectx: whatsthis, entry (indentationAmount), group (Code Generation)
 #: umbrello.kcfg:430
 #, kde-format
 msgid "The amount of indentation"
-msgstr ""
+msgstr "Míra odsazení"
 
 #. i18n: ectx: label, entry (indentationType), group (Code Generation)
 #: umbrello.kcfg:435
@@ -6775,26 +6775,26 @@ msgstr "Typ odsazení"
 #: umbrello.kcfg:436
 #, kde-format
 msgid "The Type of Indentation"
-msgstr ""
+msgstr "Typ odsazení"
 
 #. i18n: ectx: label, entry (lineEndingType), group (Code Generation)
 #: umbrello.kcfg:445
 #, kde-format
 msgid "Line Ending Type"
-msgstr ""
+msgstr "Typ konce řádku"
 
 #. i18n: ectx: whatsthis, entry (lineEndingType), group (Code Generation)
 #: umbrello.kcfg:446
 #, kde-format
 msgid "The type of line ending ( or new line type )"
-msgstr ""
+msgstr "Typ konce řádku (nebo typ nového řádku)"
 
 #. i18n: ectx: label, entry (modnamePolicy), group (Code Generation)
 #. i18n: ectx: whatsthis, entry (modnamePolicy), group (Code Generation)
 #: umbrello.kcfg:455 umbrello.kcfg:456
 #, kde-format
 msgid "Modifier Name Policy"
-msgstr ""
+msgstr "Zásady pro názvy modifikátorů"
 
 #. i18n: ectx: label, entry (outputDirectory), group (Code Generation)
 #: umbrello.kcfg:465
@@ -6806,151 +6806,151 @@ msgstr "Výstupní adresář"
 #: umbrello.kcfg:466
 #, kde-format
 msgid "The directory to which the code has to be outputted"
-msgstr ""
+msgstr "Adresář, do kterého se má kód uložit"
 
 #. i18n: ectx: whatsthis, entry (overwritePolicy), group (Code Generation)
 #: umbrello.kcfg:471
 #, kde-format
 msgid "The policy to be followed when there are name conflicts"
-msgstr ""
+msgstr "Zásady, které je třeba dodržovat v případě konfliktů názvů"
 
 #. i18n: ectx: label, entry (autoGenAccessors), group (CPP Code Generation)
 #: umbrello.kcfg:483
 #, kde-format
 msgid "Auto Generate Accessors"
-msgstr ""
+msgstr "Automatické generování přístupových metod"
 
 #. i18n: ectx: whatsthis, entry (autoGenAccessors), group (CPP Code Generation)
 #: umbrello.kcfg:484
 #, kde-format
 msgid "Enables/Disables auto generation of accessors"
-msgstr ""
+msgstr "Zapne/vypne automatické generování přístupových metod"
 
 #. i18n: ectx: whatsthis, entry (classMemberPrefix), group (CPP Code Generation)
 #: umbrello.kcfg:489
 #, kde-format
 msgid "The prefix for class members"
-msgstr ""
+msgstr "Předpona pro členy třídy"
 
 #. i18n: ectx: label, entry (inlineAccessors), group (CPP Code Generation)
 #: umbrello.kcfg:493
 #, kde-format
 msgid "Inline Accessors"
-msgstr ""
+msgstr "Vložené přístupové metody"
 
 #. i18n: ectx: whatsthis, entry (inlineAccessors), group (CPP Code Generation)
 #: umbrello.kcfg:494
 #, kde-format
 msgid "Enables/Disables Inline accessors"
-msgstr ""
+msgstr "Zapne/vypne vložené přístupové metody"
 
 #. i18n: ectx: label, entry (inlineOps), group (CPP Code Generation)
 #: umbrello.kcfg:498
 #, kde-format
 msgid "Inline operations"
-msgstr ""
+msgstr "Vložené operace"
 
 #. i18n: ectx: whatsthis, entry (inlineOps), group (CPP Code Generation)
 #: umbrello.kcfg:499
 #, kde-format
 msgid "Enables/Disables Inline Operations"
-msgstr ""
+msgstr "Zapne/vypne vložené operace"
 
 #. i18n: ectx: label, entry (packageIsNamespace), group (CPP Code Generation)
 #: umbrello.kcfg:503
 #, kde-format
 msgid "Package is namespace"
-msgstr ""
+msgstr "Balíček je jmenný prostor"
 
 #. i18n: ectx: whatsthis, entry (packageIsNamespace), group (CPP Code Generation)
 #: umbrello.kcfg:504
 #, kde-format
 msgid "Enables/Disables treating a package as a namespace"
-msgstr ""
+msgstr "Zapne/vypne zacházení s balíčkem jako s jmenným prostorem"
 
 #. i18n: ectx: label, entry (publicAccessors), group (CPP Code Generation)
 #: umbrello.kcfg:508
 #, kde-format
 msgid "Public Accessors"
-msgstr ""
+msgstr "Veřejné přístupové metody"
 
 #. i18n: ectx: whatsthis, entry (publicAccessors), group (CPP Code Generation)
 #: umbrello.kcfg:509
 #, kde-format
 msgid "Enables/Disables public accessors"
-msgstr ""
+msgstr "Zapne/vypne veřejné přístupové metody"
 
 #. i18n: ectx: label, entry (stringClassName), group (CPP Code Generation)
 #: umbrello.kcfg:513
 #, kde-format
 msgid "String Class Name"
-msgstr ""
+msgstr "Název třídy řetězce"
 
 #. i18n: ectx: whatsthis, entry (stringClassName), group (CPP Code Generation)
 #: umbrello.kcfg:514
 #, kde-format
 msgid "The name of the string class"
-msgstr ""
+msgstr "Název třídy řetězce"
 
 #. i18n: ectx: label, entry (stringClassNameInclude), group (CPP Code Generation)
 #: umbrello.kcfg:518
 #, kde-format
 msgid "String Class Name Include"
-msgstr ""
+msgstr "Zahrnout název třídy řetězce"
 
 #. i18n: ectx: whatsthis, entry (stringClassNameInclude), group (CPP Code Generation)
 #: umbrello.kcfg:519
 #, kde-format
 msgid "The name of the string class to be included"
-msgstr ""
+msgstr "Název třídy řetězců, která má být zahrnuta"
 
 #. i18n: ectx: label, entry (stringIncludeIsGlobal), group (CPP Code Generation)
 #: umbrello.kcfg:523
 #, kde-format
 msgid "String Include is Global"
-msgstr ""
+msgstr "Globální zahrnutí řetězce"
 
 #. i18n: ectx: whatsthis, entry (stringIncludeIsGlobal), group (CPP Code Generation)
 #: umbrello.kcfg:524
 #, kde-format
 msgid "Enables/Disables global inclusion of string"
-msgstr ""
+msgstr "Zapne/vypne globální zahrnutí řetězce"
 
 #. i18n: ectx: label, entry (vectorClassName), group (CPP Code Generation)
 #: umbrello.kcfg:528
 #, kde-format
 msgid "Vector Class Name"
-msgstr ""
+msgstr "Název třídy vektorů"
 
 #. i18n: ectx: whatsthis, entry (vectorClassName), group (CPP Code Generation)
 #: umbrello.kcfg:529
 #, kde-format
 msgid "The name of the vector class"
-msgstr ""
+msgstr "Název třídy vektoru"
 
 #. i18n: ectx: label, entry (vectorClassNameInclude), group (CPP Code Generation)
 #: umbrello.kcfg:533
 #, kde-format
 msgid "Vector Class Name Include"
-msgstr ""
+msgstr "Zahrnout název třídy vektoru"
 
 #. i18n: ectx: whatsthis, entry (vectorClassNameInclude), group (CPP Code Generation)
 #: umbrello.kcfg:534
 #, kde-format
 msgid "The name of the vector class to be included"
-msgstr ""
+msgstr "Název třídy vektoru, která má být zahrnuta"
 
 #. i18n: ectx: label, entry (vectorIncludeIsGlobal), group (CPP Code Generation)
 #: umbrello.kcfg:538
 #, kde-format
 msgid "Vector include is global"
-msgstr ""
+msgstr "Globální zahrnutí vektoru"
 
 #. i18n: ectx: whatsthis, entry (vectorIncludeIsGlobal), group (CPP Code Generation)
 #: umbrello.kcfg:539
 #, kde-format
 msgid "Enables/Disables global inclusion of vector class"
-msgstr ""
+msgstr "Zapne/vypne globální zahrnutí třídy vektorů"
 
 #. i18n: ectx: label, entry (virtualDestructors), group (CPP Code Generation)
 #: umbrello.kcfg:543
@@ -6962,181 +6962,189 @@ msgstr "Virtuální destruktory"
 #: umbrello.kcfg:544
 #, kde-format
 msgid "Enables/Disables virtual destructors"
-msgstr ""
+msgstr "Zapne/vypne virtuální destruktory"
 
 #. i18n: ectx: label, entry (getterWithGetPrefix), group (CPP Code Generation)
 #: umbrello.kcfg:548
 #, kde-format
 msgid "Getters with 'get' prefix"
-msgstr ""
+msgstr "Gettery s předponou 'get'"
 
 #. i18n: ectx: whatsthis, entry (getterWithGetPrefix), group (CPP Code Generation)
 #: umbrello.kcfg:549
 #, kde-format
 msgid "If enabled, create getters with 'get' prefix"
-msgstr ""
+msgstr "Je-li tato možnost zapnutá, vytvoří se gettery s předponou 'get'"
 
 #. i18n: ectx: label, entry (removePrefixFromAccessorMethods), group (CPP Code Generation)
 #: umbrello.kcfg:553
 #, kde-format
 msgid "Remove prefix '[a-zA-Z]_' from accessor methods"
-msgstr ""
+msgstr "Odstranit předponu '[a-zA-Z]_' z metod přístupu"
 
 #. i18n: ectx: whatsthis, entry (removePrefixFromAccessorMethods), group (CPP Code Generation)
 #: umbrello.kcfg:554
 #, kde-format
 msgid "If enabled, remove prefix '[a-zA-Z]_' from accessor methods"
 msgstr ""
+"Je-li tato možnost zapnutá, odstraní se z přístupových metod předpona '[a-zA-"
+"Z]_'"
 
 #. i18n: ectx: whatsthis, entry (accessorMethodsStartWithUpperCase), group (CPP Code Generation)
 #: umbrello.kcfg:559
 #, kde-format
 msgid "If enabled, accessor methods start with capital letters"
-msgstr ""
+msgstr "Je-li tato možnost zapnutá, začínají přístupové metody velkými písmeny"
 
 #. i18n: ectx: label, entry (docToolTag), group (CPP Code Generation)
 #: umbrello.kcfg:563
 #, kde-format
 msgid "Documentation tags"
-msgstr ""
+msgstr "Značky dokumentace"
 
 #. i18n: ectx: whatsthis, entry (docToolTag), group (CPP Code Generation)
 #: umbrello.kcfg:564
 #, kde-format
 msgid "The tag used for generating doxygen documentation (\\\\, @)"
-msgstr ""
+msgstr "Značka používaná pro generování dokumentace pomocí Doxygenu (\\\\, @)"
 
 #. i18n: ectx: label, entry (autoGenerateAttributeAccessorsD), group (D Code Generation)
 #: umbrello.kcfg:570
 #, kde-format
 msgid "Auto Generate Attribute Accessors ( D )"
-msgstr ""
+msgstr "Automatické generování přístupových metod pro atributy ( D )"
 
 #. i18n: ectx: whatsthis, entry (autoGenerateAttributeAccessorsD), group (D Code Generation)
 #: umbrello.kcfg:571
 #, kde-format
 msgid "Enables/Disables auto generation of attribute accessors ( D )"
 msgstr ""
+"Zapne/vypne automatické generování přístupových metod pro atributy ( D )"
 
 #. i18n: ectx: label, entry (autoGenerateAssocAccessorsD), group (D Code Generation)
 #: umbrello.kcfg:575
 #, kde-format
 msgid "Auto Generate Assoc Accessors ( D )"
-msgstr ""
+msgstr "Automatické generování asociativních přístupových metod ( D )"
 
 #. i18n: ectx: whatsthis, entry (autoGenerateAssocAccessorsD), group (D Code Generation)
 #: umbrello.kcfg:576
 #, kde-format
 msgid "Enables/Disables auto generation of association accessors ( D )"
 msgstr ""
+"Zapne/vypne automatické generování přístupových metod pro asociace ( D )"
 
 #. i18n: ectx: label, entry (buildANTDocumentD), group (D Code Generation)
 #: umbrello.kcfg:580
 #, kde-format
 msgid "Build ANT Document (D)"
-msgstr ""
+msgstr "Sestavit dokument ANT (D)"
 
 #. i18n: ectx: whatsthis, entry (buildANTDocumentD), group (D Code Generation)
 #: umbrello.kcfg:581
 #, kde-format
 msgid "Enables/Disables building of ANT Document (D)"
-msgstr ""
+msgstr "Zapne/vypne generování dokumentu ANT (D)"
 
 #. i18n: ectx: label, entry (autoGenerateAttributeAccessorsJava), group (Java Code Generation)
 #: umbrello.kcfg:587
 #, kde-format
 msgid "Auto Generate Attribute Accessors (Java)"
-msgstr ""
+msgstr "Automatické generování přístupových metod pro atributy (Java)"
 
 #. i18n: ectx: whatsthis, entry (autoGenerateAttributeAccessorsJava), group (Java Code Generation)
 #: umbrello.kcfg:588
 #, kde-format
 msgid "Enables/Disables auto generation of attribute accessors (Java)"
 msgstr ""
+"Zapne/vypne automatické generování přístupových metod pro atributy (Java)"
 
 #. i18n: ectx: label, entry (autoGenerateAssocAccessorsJava), group (Java Code Generation)
 #: umbrello.kcfg:592
 #, kde-format
 msgid "Auto Generate Assoc Accessors (Java)"
-msgstr ""
+msgstr "Automatické generování asociativních přístupových metod (Java)"
 
 #. i18n: ectx: whatsthis, entry (autoGenerateAssocAccessorsJava), group (Java Code Generation)
 #: umbrello.kcfg:593
 #, kde-format
 msgid "Enables/Disables auto generation of association accessors (Java)"
 msgstr ""
+"Zapne/vypne automatické generování přístupových metod pro asociace (Java)"
 
 #. i18n: ectx: label, entry (buildANTDocumentJava), group (Java Code Generation)
 #: umbrello.kcfg:597
 #, kde-format
 msgid "Build ANT Document (Java)"
-msgstr ""
+msgstr "Sestavit dokument ANT (Java)"
 
 #. i18n: ectx: whatsthis, entry (buildANTDocumentJava), group (Java Code Generation)
 #: umbrello.kcfg:598
 #, kde-format
 msgid "Enables/Disables building of ANT Document (Java)"
-msgstr ""
+msgstr "Zapne/vypne generování dokumentu ANT (Java)"
 
 #. i18n: ectx: label, entry (autoGenerateAttributeAccessorsRuby), group (Ruby Code Generation)
 #: umbrello.kcfg:604
 #, kde-format
 msgid "Auto Generate Attribute Accessors (Ruby)"
-msgstr ""
+msgstr "Automatické generování přístupových metod pro atributy (Ruby)"
 
 #. i18n: ectx: whatsthis, entry (autoGenerateAttributeAccessorsRuby), group (Ruby Code Generation)
 #: umbrello.kcfg:605
 #, kde-format
 msgid "Enables/Disables auto generation of attribute accessors (Ruby)"
 msgstr ""
+"Zapne/vypne automatické generování přístupových metod pro atributy (Ruby)"
 
 #. i18n: ectx: label, entry (autoGenerateAssocAccessorsRuby), group (Ruby Code Generation)
 #: umbrello.kcfg:609
 #, kde-format
 msgid "Auto Generate Assoc Accessors (Ruby)"
-msgstr ""
+msgstr "Automatické generování asociativních přístupových metod (Ruby)"
 
 #. i18n: ectx: whatsthis, entry (autoGenerateAssocAccessorsRuby), group (Ruby Code Generation)
 #: umbrello.kcfg:610
 #, kde-format
 msgid "Enables/Disables auto generation of association accessors (Ruby)"
 msgstr ""
+"Zapne/vypne automatické generování přístupových metod pro asociace (Ruby)"
 
 #. i18n: ectx: label, entry (autoDotPath), group (Auto Layout)
 #: umbrello.kcfg:616
 #, kde-format
 msgid "Automatic Dot Path"
-msgstr ""
+msgstr "Automatická cesta k Dot"
 
 #. i18n: ectx: whatsthis, entry (autoDotPath), group (Auto Layout)
 #: umbrello.kcfg:617
 #, kde-format
 msgid "determine automatically the path of dot executable"
-msgstr ""
+msgstr "automaticky určit cestu ke spustitelnému souboru dot"
 
 #. i18n: ectx: label, entry (dotPath), group (Auto Layout)
 #: umbrello.kcfg:621
 #, kde-format
 msgid "Dot Path"
-msgstr ""
+msgstr "Cesta k Dot"
 
 #. i18n: ectx: whatsthis, entry (dotPath), group (Auto Layout)
 #: umbrello.kcfg:622
 #, kde-format
 msgid "set path to dot executable (optional)"
-msgstr ""
+msgstr "nastavit cestu ke spustitelnému souboru dot (volitelné)"
 
 #. i18n: ectx: label, entry (showExportLayout), group (Auto Layout)
 #: umbrello.kcfg:626
 #, kde-format
 msgid "Show Export Layout"
-msgstr ""
+msgstr "Zobrazit rozvržení pro export"
 
 #. i18n: ectx: whatsthis, entry (showExportLayout), group (Auto Layout)
 #: umbrello.kcfg:627
 #, kde-format
 msgid "show export layout"
-msgstr ""
+msgstr "zobrazit rozvržení pro export"
 
 #. i18n: ectx: Menu (file_export)
 #: umbrelloui.rc.cmake:5
@@ -7213,12 +7221,12 @@ msgstr "Na&stavení"
 #: umlapp.cpp:343
 #, kde-format
 msgid "&Export model to DocBook"
-msgstr ""
+msgstr "&Exportovat model do DocBooku"
 
 #: umlapp.cpp:347
 #, kde-format
 msgid "&Export model to XHTML"
-msgstr ""
+msgstr "&Exportovat model do XHTML"
 
 #: umlapp.cpp:351
 #, kde-format
@@ -7233,7 +7241,7 @@ msgstr "Nastavit &výchozí datový typ pro aktivní jazyk"
 #: umlapp.cpp:362
 #, kde-format
 msgid "Code &Importing Wizard..."
-msgstr ""
+msgstr "Průvodce &importem kódu..."
 
 #: umlapp.cpp:372
 #, kde-format
@@ -7283,7 +7291,7 @@ msgstr "Vytiskne současný dokument"
 #: umlapp.cpp:431
 #, kde-format
 msgid "Print Preview of the document"
-msgstr ""
+msgstr "Náhled tisku dokumentu"
 
 #: umlapp.cpp:432
 #, kde-format
@@ -7293,12 +7301,12 @@ msgstr "Ukončí aplikaci"
 #: umlapp.cpp:433
 #, kde-format
 msgid "Exports the model to the docbook format"
-msgstr ""
+msgstr "Exportuje model do formátu DocBook"
 
 #: umlapp.cpp:434
 #, kde-format
 msgid "Exports the model to the XHTML format"
-msgstr ""
+msgstr "Exportuje model do formátu XHTML"
 
 #: umlapp.cpp:435
 #, kde-format
@@ -7434,12 +7442,12 @@ msgstr "Přesu&nout kartu doprava"
 #: umlapp.cpp:621
 #, kde-format
 msgid "Select Diagram on Left"
-msgstr ""
+msgstr "Vyberte diagram vlevo"
 
 #: umlapp.cpp:622
 #, kde-format
 msgid "Select Diagram on Right"
-msgstr ""
+msgstr "Vyberte diagram vpravo"
 
 #: umlapp.cpp:758
 #, kde-format
@@ -7557,12 +7565,12 @@ msgstr "Přepsat"
 #: umlapp.cpp:1287
 #, kde-format
 msgid "Closing file..."
-msgstr "Uzavírání souboru..."
+msgstr "Zavírání souboru..."
 
 #: umlapp.cpp:1298
 #, kde-format
 msgid "No search term entered"
-msgstr ""
+msgstr "Nebylo zadáno žádné vyhledávané slovo"
 
 #: umlapp.cpp:1304
 #, kde-format
@@ -7637,17 +7645,17 @@ msgstr "Nelze prohlížet kód z jednoduchého editoru kódu."
 #: umlapp.cpp:2619
 #, kde-format
 msgid "Select file(s) to import:"
-msgstr ""
+msgstr "Vyberte soubory k importu:"
 
 #: umlapp.cpp:2648
 #, kde-format
 msgid "Select directory to import:"
-msgstr ""
+msgstr "Vyberte adresář k importu:"
 
 #: umlapp.cpp:3171
 #, kde-format
 msgid "XHTML Generation failed ."
-msgstr ""
+msgstr "Generování XHTML se nezdařilo."
 
 #: umlappprivate.h:103
 #, kde-format
@@ -7657,7 +7665,7 @@ msgstr "Zobrazit/skrýt okno"
 #: umlappprivate.h:189
 #, kde-format
 msgid "&Bird's eye view"
-msgstr ""
+msgstr "&Pohled z ptačí perspektivy"
 
 #: umlappprivate.h:197
 #, kde-format
@@ -7727,7 +7735,7 @@ msgstr "Pohled nasazení"
 #: umldoc.cpp:222
 #, kde-format
 msgid "Entity Relationship Model"
-msgstr ""
+msgstr "Model vztahů mezi entitami"
 
 #: umldoc.cpp:248
 #, kde-format
@@ -7913,7 +7921,7 @@ msgstr "Zadejte nový název"
 #: umldoc.cpp:2309
 #, kde-format
 msgid "Unsupported xmi file version: %1"
-msgstr ""
+msgstr "Nepodporovaná verze souboru XMI: %1"
 
 #: umldoc.cpp:2473
 #, kde-format
@@ -7923,7 +7931,7 @@ msgstr "Nastavování dokumentu..."
 #: umldoc.cpp:2502
 #, kde-format
 msgid "Resolving object references..."
-msgstr ""
+msgstr "Řešení odkazů na objekty..."
 
 #: umldoc.cpp:2610
 #, kde-format
@@ -7943,17 +7951,17 @@ msgstr "/autosave%1"
 #: umllistview.cpp:530
 #, kde-format
 msgid "Externalize Folder"
-msgstr ""
+msgstr "Externalizovat složku"
 
 #: umllistview.cpp:550
 #, kde-format
 msgid "Folder %1 must be relative to the main model directory, %2."
-msgstr ""
+msgstr "Složka %1 musí být relativní vůči hlavnímu adresáři modelu, %2."
 
 #: umllistview.cpp:551
 #, kde-format
 msgid "Path Error"
-msgstr ""
+msgstr "Chyba cesty"
 
 #: umllistview.cpp:559
 #, kde-format
@@ -7961,6 +7969,8 @@ msgid ""
 "File %1 already exists!\n"
 "The existing file will be overwritten."
 msgstr ""
+"Soubor %1 již existuje!\n"
+"Stávající soubor bude přepsán."
 
 #: umllistview.cpp:560
 #, kde-format
@@ -7995,27 +8005,27 @@ msgstr "Nastavení"
 #: umllistview.cpp:2457
 #, kde-format
 msgid "Loading listview..."
-msgstr ""
+msgstr "Načítání seznamu..."
 
 #: umllistview.cpp:2826
 #, kde-format
 msgid "The class must be emptied before it can be deleted."
-msgstr ""
+msgstr "Třídu je nutné nejprve vyprázdnit, aby ji bylo možné smazat."
 
 #: umllistview.cpp:2827
 #, kde-format
 msgid "Class Not Empty"
-msgstr ""
+msgstr "Třída není prázdná"
 
 #: umllistview.cpp:2831
 #, kde-format
 msgid "The package must be emptied before it can be deleted."
-msgstr ""
+msgstr "Balíček je nutné nejprve vyprázdnit, než jej bude možné odstranit."
 
 #: umllistview.cpp:2832
 #, kde-format
 msgid "Package Not Empty"
-msgstr ""
+msgstr "Balíček není prázdný"
 
 #: umllistview.cpp:2836
 #, kde-format
@@ -8031,17 +8041,17 @@ msgstr "Složka není prázdná"
 #: umllistviewitem.cpp:684
 #, kde-format
 msgid "Rename canceled"
-msgstr ""
+msgstr "Přejmenování bylo zrušeno"
 
 #: umllistviewitem.cpp:719
 #, kde-format
 msgid "Renaming an item of listview type %1 is not yet implemented."
-msgstr ""
+msgstr "Přejmenování položky typu seznamu %1 zatím není implementováno."
 
 #: umllistviewitem.cpp:720
 #, kde-format
 msgid "Function Not Implemented"
-msgstr ""
+msgstr "Funkce není implementována"
 
 #: umllistviewitem.cpp:734
 #, kde-format
@@ -8070,7 +8080,7 @@ msgstr "nové_pole"
 #: umlmodel/umlcanvasobject.cpp:209
 #, kde-format
 msgid "new_fkey_constraint"
-msgstr ""
+msgstr "nové_klíčové_omezení"
 
 #: umlmodel/umlclassifier.cpp:281
 #, kde-format
@@ -8183,6 +8193,9 @@ msgid ""
 "already exists in the package %2.\n"
 "Please enter a new name:"
 msgstr ""
+"Objekt s názvem %1\n"
+"již v balíčku %2 existuje.\n"
+"Zadejte prosím nový název:"
 
 #: umlscene.cpp:726
 #, kde-format
@@ -8252,12 +8265,12 @@ msgstr "Import ze souboru selhal."
 #: umlviewimageexporter.cpp:73
 #, kde-format
 msgid "Exporting view..."
-msgstr ""
+msgstr "Exportování pohledu..."
 
 #: umlviewimageexporter.cpp:78
 #, kde-format
 msgid "An error happened when exporting the image:\n"
-msgstr ""
+msgstr "Při exportu obrázku došlo k chybě:\n"
 
 #: umlviewimageexporter.cpp:109
 #, kde-format
@@ -8286,7 +8299,7 @@ msgstr "Nelze vytvořit adresář: %1"
 #: umlviewimageexportermodel.cpp:259
 #, kde-format
 msgid "A problem occurred while saving diagram in %1"
-msgstr ""
+msgstr "Při ukládání schématu v %1 došlo k chybě"
 
 #: umlwidgets/associationwidget.cpp:2642
 #, kde-format
@@ -8322,11 +8335,13 @@ msgstr "Zadejte název úlohy:"
 #, kde-format
 msgid "Press Ctrl with left mouse click to delete a point"
 msgstr ""
+"Chcete-li smazat bod, stiskněte klávesu Ctrl a současně klikněte levým "
+"tlačítkem myši"
 
 #: umlwidgets/combinedfragmentwidget.cpp:303
 #, kde-format
 msgid "Enter the name of the diagram referenced"
-msgstr ""
+msgstr "Zadejte název diagramu, na který se odkazuje"
 
 #: umlwidgets/combinedfragmentwidget.cpp:303
 #, kde-format
@@ -8344,12 +8359,12 @@ msgstr "-"
 #: umlwidgets/combinedfragmentwidget.cpp:436
 #, kde-format
 msgid "Enter the guard of the loop"
-msgstr ""
+msgstr "Zadejte ochranu smyčky"
 
 #: umlwidgets/combinedfragmentwidget.cpp:307
 #, kde-format
 msgid "Enter the first alternative name"
-msgstr ""
+msgstr "Zadejte první alternativní název"
 
 #: umlwidgets/combinedfragmentwidget.cpp:426
 #, kde-format
@@ -8364,17 +8379,17 @@ msgstr "Zadejte první alternativu :"
 #: umlwidgets/combinedfragmentwidget.cpp:431
 #, kde-format
 msgid "Enter referenced diagram name"
-msgstr ""
+msgstr "Zadejte název diagramu, na který se odkazuje"
 
 #: umlwidgets/combinedfragmentwidget.cpp:432
 #, kde-format
 msgid "Enter referenced diagram name :"
-msgstr ""
+msgstr "Zadejte název odkazovaného schématu:"
 
 #: umlwidgets/combinedfragmentwidget.cpp:437
 #, kde-format
 msgid "Enter the guard of the loop:"
-msgstr ""
+msgstr "Zadejte ochranu smyčky:"
 
 #: umlwidgets/floatingdashlinewidget.cpp:102
 #, kde-format
@@ -8416,12 +8431,12 @@ msgstr "Zadejte název operace:"
 #: worktoolbar.cpp:331
 #, kde-format
 msgid "Precondition"
-msgstr ""
+msgstr "Podmínka před provedením"
 
 #: umlwidgets/notewidget.cpp:220
 #, kde-format
 msgid "Postcondition"
-msgstr ""
+msgstr "Podmínka po provedení"
 
 #: umlwidgets/notewidget.cpp:221
 #, kde-format
@@ -8436,82 +8451,82 @@ msgstr "Typ poznámky"
 #: umlwidgets/notewidget.cpp:225
 #, kde-format
 msgid "Select the Note Type"
-msgstr ""
+msgstr "Vyberte typ poznámky"
 
 #: umlwidgets/objectnodewidget.cpp:220
 #, kde-format
 msgid "Enter Object Node Name"
-msgstr ""
+msgstr "Zadejte název uzlu objektu"
 
 #: umlwidgets/objectnodewidget.cpp:221
 #, kde-format
 msgid "Enter the name of the object node :"
-msgstr ""
+msgstr "Zadejte název uzlu objektu:"
 
 #: umlwidgets/objectnodewidget.cpp:298
 #, kde-format
 msgid "Select Object node type"
-msgstr ""
+msgstr "Vyberte typ uzlu objektu"
 
 #: umlwidgets/objectnodewidget.cpp:298
 #, kde-format
 msgid "Select the object node type"
-msgstr ""
+msgstr "Vyberte typ uzlu objektu"
 
 #: umlwidgets/objectnodewidget.cpp:304
 #, kde-format
 msgid "Enter the name of the data store node"
-msgstr ""
+msgstr "Zadejte název uzlu úložiště dat"
 
 #: umlwidgets/objectnodewidget.cpp:304
 #, kde-format
 msgid "data store name"
-msgstr ""
+msgstr "název úložiště dat"
 
 #: umlwidgets/objectnodewidget.cpp:306
 #, kde-format
 msgid "Enter the name of the buffer node"
-msgstr ""
+msgstr "Zadejte název vyrovnávacího uzlu"
 
 #: umlwidgets/objectnodewidget.cpp:306
 #, kde-format
 msgid "Enter the name of the buffer"
-msgstr ""
+msgstr "Zadejte název vyrovnávací paměti"
 
 #: umlwidgets/objectnodewidget.cpp:306
 #, kde-format
 msgid "centralBuffer"
-msgstr ""
+msgstr "centralBuffer"
 
 #: umlwidgets/objectnodewidget.cpp:308
 #, kde-format
 msgid "Enter the name of the object flow"
-msgstr ""
+msgstr "Zadejte název toku objektů"
 
 #: umlwidgets/objectnodewidget.cpp:308
 #, kde-format
 msgid "object flow"
-msgstr ""
+msgstr "tok objektů"
 
 #: umlwidgets/objectnodewidget.cpp:325
 #, kde-format
 msgid "Enter Object Flow State"
-msgstr ""
+msgstr "Zadejte stav toku objektů"
 
 #: umlwidgets/objectnodewidget.cpp:326
 #, kde-format
 msgid "Enter State (keep '-' if there is no state for the object) "
-msgstr ""
+msgstr "Zadejte stav (pokud objekt nemá žádný stav, ponechte znak '-')."
 
 #: umlwidgets/signalwidget.cpp:326
 #, kde-format
 msgid "Enter signal name"
-msgstr ""
+msgstr "Zadejte název signálu"
 
 #: umlwidgets/signalwidget.cpp:327
 #, kde-format
 msgid "Enter the signal name :"
-msgstr ""
+msgstr "Zadejte název signálu:"
 
 #: umlwidgets/statewidget.cpp:593
 #, kde-format
@@ -8530,6 +8545,8 @@ msgid ""
 "Hold shift or ctrl to move in X axis. Hold shift and control to move in Y "
 "axis. Right button click to cancel move."
 msgstr ""
+"Podržte klávesu Shift nebo Ctrl pro pohyb po ose X. Podržte klávesy Shift a "
+"Ctrl pro pohyb po ose Y. Kliknutím pravým tlačítkem myši pohyb zrušíte."
 
 #: umlwidgets/umlwidget.cpp:558
 #, kde-format
@@ -8549,17 +8566,17 @@ msgstr "Zadejte název objektu:"
 #: umlwidgets/umlwidget.cpp:1560
 #, kde-format
 msgid "Hold shift or control to move in X axis."
-msgstr ""
+msgstr "Podržte klávesu Shift nebo Ctrl a pohybujte se po ose X."
 
 #: umlwidgets/umlwidget.cpp:1561
 #, kde-format
 msgid "Hold shift and control to move in Y axis."
-msgstr ""
+msgstr "Podržte klávesy Shift a Ctrl a pohybujte se po ose Y."
 
 #: umlwidgets/widget_utils.cpp:825
 #, kde-format
 msgid "new actor"
-msgstr ""
+msgstr "nový účastník"
 
 #: umlwidgets/widget_utils.cpp:826
 #, kde-format
@@ -8574,7 +8591,7 @@ msgstr "nová asociace"
 #: umlwidgets/widget_utils.cpp:828
 #, kde-format
 msgid "new box"
-msgstr ""
+msgstr "nové pole"
 
 #: umlwidgets/widget_utils.cpp:829
 #, kde-format
@@ -8589,7 +8606,7 @@ msgstr "nová třída"
 #: umlwidgets/widget_utils.cpp:831
 #, kde-format
 msgid "new combined fragment"
-msgstr ""
+msgstr "nový kombinovaný fragment"
 
 #: umlwidgets/widget_utils.cpp:832
 #, kde-format
@@ -8614,12 +8631,12 @@ msgstr "nový výčet"
 #: umlwidgets/widget_utils.cpp:836
 #, kde-format
 msgid "new floating dash line"
-msgstr ""
+msgstr "nová plovoucí přerušovaná čára"
 
 #: umlwidgets/widget_utils.cpp:837
 #, kde-format
 msgid "new fork/join"
-msgstr ""
+msgstr "nová větev/spojení"
 
 #: umlwidgets/widget_utils.cpp:838
 #, kde-format
@@ -8629,7 +8646,7 @@ msgstr "nová instance"
 #: umlwidgets/widget_utils.cpp:839
 #, kde-format
 msgid "new interface"
-msgstr ""
+msgstr "nové rozhraní"
 
 #: umlwidgets/widget_utils.cpp:840
 #, kde-format
@@ -8649,17 +8666,17 @@ msgstr "nová poznámka"
 #: umlwidgets/widget_utils.cpp:843
 #, kde-format
 msgid "new object"
-msgstr ""
+msgstr "nový objekt"
 
 #: umlwidgets/widget_utils.cpp:844
 #, kde-format
 msgid "new object node"
-msgstr ""
+msgstr "nový uzel objektu"
 
 #: umlwidgets/widget_utils.cpp:845
 #, kde-format
 msgid "new package"
-msgstr ""
+msgstr "nový balíček"
 
 #: umlwidgets/widget_utils.cpp:846
 #, kde-format
@@ -8674,12 +8691,12 @@ msgstr "nový port"
 #: umlwidgets/widget_utils.cpp:848
 #, kde-format
 msgid "new precondition"
-msgstr ""
+msgstr "nová podmínka před provedením"
 
 #: umlwidgets/widget_utils.cpp:849
 #, kde-format
 msgid "new region"
-msgstr ""
+msgstr "nová oblast"
 
 #: umlwidgets/widget_utils.cpp:850
 #, kde-format
@@ -8694,17 +8711,17 @@ msgstr "nový text"
 #: umlwidgets/widget_utils.cpp:853
 #, kde-format
 msgid "new UML widget"
-msgstr ""
+msgstr "nový widget UML"
 
 #: umlwidgets/widget_utils.cpp:854
 #, kde-format
 msgid "new use case"
-msgstr ""
+msgstr "nový případ použití"
 
 #: umlwidgets/widget_utils.cpp:858
 #, kde-format
 msgid "new widget"
-msgstr ""
+msgstr "nový widget"
 
 #: umlwidgets/widget_utils.cpp:871
 #, kde-format
@@ -8714,22 +8731,22 @@ msgstr "Nová aktivita"
 #: umlwidgets/widget_utils.cpp:875
 #, kde-format
 msgid "New box"
-msgstr ""
+msgstr "Nové pole"
 
 #: umlwidgets/widget_utils.cpp:878
 #, kde-format
 msgid "New combined fragment"
-msgstr ""
+msgstr "Nový kombinovaný fragment"
 
 #: umlwidgets/widget_utils.cpp:883
 #, kde-format
 msgid "New floating dash line"
-msgstr ""
+msgstr "Nová plovoucí přerušovaná čára"
 
 #: umlwidgets/widget_utils.cpp:884
 #, kde-format
 msgid "New fork/join"
-msgstr ""
+msgstr "Nová větev/spojení"
 
 #: umlwidgets/widget_utils.cpp:887
 #, kde-format
@@ -8744,12 +8761,12 @@ msgstr "Nová poznámka"
 #: umlwidgets/widget_utils.cpp:890
 #, kde-format
 msgid "New object"
-msgstr ""
+msgstr "Nový objekt"
 
 #: umlwidgets/widget_utils.cpp:891
 #, kde-format
 msgid "New object node"
-msgstr ""
+msgstr "Nový uzel objektu"
 
 #: umlwidgets/widget_utils.cpp:893
 #, kde-format
@@ -8759,12 +8776,12 @@ msgstr "Nový pin"
 #: umlwidgets/widget_utils.cpp:895
 #, kde-format
 msgid "New precondition"
-msgstr ""
+msgstr "Nová podmínka před provedením"
 
 #: umlwidgets/widget_utils.cpp:896
 #, kde-format
 msgid "New region"
-msgstr ""
+msgstr "Nová oblast"
 
 #: umlwidgets/widget_utils.cpp:897
 #, kde-format
@@ -8784,87 +8801,87 @@ msgstr "Nový text"
 #: umlwidgets/widget_utils.cpp:900
 #, kde-format
 msgid "New UML widget"
-msgstr ""
+msgstr "Nový widget UML"
 
 #: umlwidgets/widget_utils.cpp:905
 #, kde-format
 msgid "New widget"
-msgstr ""
+msgstr "Nový widget"
 
 #: umlwidgets/widget_utils.cpp:921
 #, kde-format
 msgid "Enter the name of the new box:"
-msgstr ""
+msgstr "Zadejte název nového pole:"
 
 #: umlwidgets/widget_utils.cpp:924
 #, kde-format
 msgid "Enter the name of the new combined fragment:"
-msgstr ""
+msgstr "Zadejte název nového kombinovaného fragmentu:"
 
 #: umlwidgets/widget_utils.cpp:929
 #, kde-format
 msgid "Enter the name of the new floating dash line:"
-msgstr ""
+msgstr "Zadejte název nové přerušované čáry:"
 
 #: umlwidgets/widget_utils.cpp:930
 #, kde-format
 msgid "Enter the name of the new fork/join:"
-msgstr ""
+msgstr "Zadejte název nového větve/spojení:"
 
 #: umlwidgets/widget_utils.cpp:933
 #, kde-format
 msgid "Enter the name of the new message:"
-msgstr ""
+msgstr "Zadejte název nové zprávy:"
 
 #: umlwidgets/widget_utils.cpp:935
 #, kde-format
 msgid "Enter the name of the new note:"
-msgstr ""
+msgstr "Zadejte název nové poznámky:"
 
 #: umlwidgets/widget_utils.cpp:936
 #, kde-format
 msgid "Enter the name of the new object:"
-msgstr ""
+msgstr "Zadejte název nového objektu:"
 
 #: umlwidgets/widget_utils.cpp:937
 #, kde-format
 msgid "Enter the name of the new object node:"
-msgstr ""
+msgstr "Zadejte název nového uzlu objektu:"
 
 #: umlwidgets/widget_utils.cpp:939
 #, kde-format
 msgid "Enter the name of the new pin:"
-msgstr ""
+msgstr "Zadejte název nového pinu:"
 
 #: umlwidgets/widget_utils.cpp:941
 #, kde-format
 msgid "Enter the name of the new precondition:"
-msgstr ""
+msgstr "Zadejte název nové podmínky:"
 
 #: umlwidgets/widget_utils.cpp:942
 #, kde-format
 msgid "Enter the name of the new region:"
-msgstr ""
+msgstr "Zadejte název nové oblasti:"
 
 #: umlwidgets/widget_utils.cpp:943
 #, kde-format
 msgid "Enter the name of the new signal:"
-msgstr ""
+msgstr "Zadejte název nového signálu:"
 
 #: umlwidgets/widget_utils.cpp:945
 #, kde-format
 msgid "Enter the name of the new text:"
-msgstr ""
+msgstr "Zadejte název nového textu:"
 
 #: umlwidgets/widget_utils.cpp:946
 #, kde-format
 msgid "Enter the name of the new uml widget:"
-msgstr ""
+msgstr "Zadejte název nového widgetu UML:"
 
 #: umlwidgets/widget_utils.cpp:950
 #, kde-format
 msgid "Enter the name of the new widget:"
-msgstr ""
+msgstr "Zadejte název nového widgetu:"
 
 #: umlwidgets/widget_utils.cpp:962
 #, kde-format
@@ -8874,27 +8891,27 @@ msgstr "Přejmenovat aktivitu"
 #: umlwidgets/widget_utils.cpp:966
 #, kde-format
 msgid "Rename box"
-msgstr ""
+msgstr "Přejmenovat pole"
 
 #: umlwidgets/widget_utils.cpp:969
 #, kde-format
 msgid "Rename combined fragment"
-msgstr ""
+msgstr "Přejmenovat kombinovaný fragment"
 
 #: umlwidgets/widget_utils.cpp:974
 #, kde-format
 msgid "Rename floating dash line"
-msgstr ""
+msgstr "Přejmenovat plovoucí přerušovanou čáru"
 
 #: umlwidgets/widget_utils.cpp:975
 #, kde-format
 msgid "Rename fork/join"
-msgstr ""
+msgstr "Přejmenovat větev/spojení"
 
 #: umlwidgets/widget_utils.cpp:978
 #, kde-format
 msgid "Rename message"
-msgstr ""
+msgstr "Přejmenovat zprávu"
 
 #: umlwidgets/widget_utils.cpp:980
 #, kde-format
@@ -8909,7 +8926,7 @@ msgstr "Přejmenovat objekt"
 #: umlwidgets/widget_utils.cpp:982
 #, kde-format
 msgid "Rename object node"
-msgstr ""
+msgstr "Přejmenovat uzel objektu"
 
 #: umlwidgets/widget_utils.cpp:984
 #, kde-format
@@ -8919,7 +8936,7 @@ msgstr "Přejmenovat pin"
 #: umlwidgets/widget_utils.cpp:986
 #, kde-format
 msgid "Rename precondition"
-msgstr ""
+msgstr "Přejmenovat podmínku před provedením"
 
 #: umlwidgets/widget_utils.cpp:987
 #, kde-format
@@ -8959,92 +8976,92 @@ msgstr "Zadejte nový název aktivity:"
 #: umlwidgets/widget_utils.cpp:1012
 #, kde-format
 msgid "Enter the new name of the box:"
-msgstr ""
+msgstr "Zadejte nový název pole:"
 
 #: umlwidgets/widget_utils.cpp:1015
 #, kde-format
 msgid "Enter the new name of the combined fragment:"
-msgstr ""
+msgstr "Zadejte nový název kombinovaného fragmentu:"
 
 #: umlwidgets/widget_utils.cpp:1020
 #, kde-format
 msgid "Enter the new name of the floating dash line:"
-msgstr ""
+msgstr "Zadejte nový název plovoucí přerušované čáry:"
 
 #: umlwidgets/widget_utils.cpp:1021
 #, kde-format
 msgid "Enter the new name of the fork/join widget:"
-msgstr ""
+msgstr "Zadejte nový název widgetu větve/spojení:"
 
 #: umlwidgets/widget_utils.cpp:1024
 #, kde-format
 msgid "Enter the new name of the message:"
-msgstr ""
+msgstr "Zadejte nový název zprávy:"
 
 #: umlwidgets/widget_utils.cpp:1026
 #, kde-format
 msgid "Enter the new name of the note:"
-msgstr ""
+msgstr "Zadejte nový název poznámky:"
 
 #: umlwidgets/widget_utils.cpp:1027
 #, kde-format
 msgid "Enter the new name of the object:"
-msgstr ""
+msgstr "Zadejte nový název objektu:"
 
 #: umlwidgets/widget_utils.cpp:1028
 #, kde-format
 msgid "Enter the new name of the object node:"
-msgstr ""
+msgstr "Zadejte nový název uzlu objektu:"
 
 #: umlwidgets/widget_utils.cpp:1030
 #, kde-format
 msgid "Enter the new name of the pin:"
-msgstr ""
+msgstr "Zadejte nový název pinu:"
 
 #: umlwidgets/widget_utils.cpp:1032
 #, kde-format
 msgid "Enter the new name of the precondition:"
-msgstr ""
+msgstr "Zadejte nový název podmínky:"
 
 #: umlwidgets/widget_utils.cpp:1033
 #, kde-format
 msgid "Enter the new name of the region:"
-msgstr ""
+msgstr "Zadejte nový název oblasti:"
 
 #: umlwidgets/widget_utils.cpp:1034
 #, kde-format
 msgid "Enter the new name of the signal:"
-msgstr ""
+msgstr "Zadejte nový název signálu:"
 
 #: umlwidgets/widget_utils.cpp:1035
 #, kde-format
 msgid "Enter the new name of the state:"
-msgstr ""
+msgstr "Zadejte nový název stavu:"
 
 #: umlwidgets/widget_utils.cpp:1036
 #, kde-format
 msgid "Enter the new name of the text:"
-msgstr ""
+msgstr "Zadejte nový název textu:"
 
 #: umlwidgets/widget_utils.cpp:1037
 #, kde-format
 msgid "Enter the new name of the uml widget:"
-msgstr ""
+msgstr "Zadejte nový název widgetu UML:"
 
 #: umlwidgets/widget_utils.cpp:1041
 #, kde-format
 msgid "Enter the new name of the widget:"
-msgstr ""
+msgstr "Zadejte nový název widgetu:"
 
 #: umlwidgets/widgetbase.cpp:1255 worktoolbar.cpp:337
 #, kde-format
 msgid "Box"
-msgstr "Hranol"
+msgstr "Pole"
 
 #: umlwidgets/widgetbase.cpp:1261
 #, kde-format
 msgid "CombinedFragment"
-msgstr ""
+msgstr "Kombinovaný fragment"
 
 #: umlwidgets/widgetbase.cpp:1270 worktoolbar.cpp:362
 #, kde-format
@@ -9059,12 +9076,12 @@ msgstr "Výčet"
 #: umlwidgets/widgetbase.cpp:1279
 #, kde-format
 msgid "FloatingDashLine"
-msgstr ""
+msgstr "Plovoucí přerušovaná čára"
 
 #: umlwidgets/widgetbase.cpp:1282
 #, kde-format
 msgid "ForkJoin"
-msgstr ""
+msgstr "Větev/spojení"
 
 #: umlwidgets/widgetbase.cpp:1288
 #, kde-format
@@ -9084,7 +9101,7 @@ msgstr "Objekt"
 #: umlwidgets/widgetbase.cpp:1300
 #, kde-format
 msgid "ObjectNode"
-msgstr ""
+msgstr "Uzel objektu"
 
 #: umlwidgets/widgetbase.cpp:1318
 #, kde-format
@@ -9130,7 +9147,7 @@ msgstr "Zničit"
 #: worktoolbar.cpp:330
 #, kde-format
 msgid "Combined Fragment"
-msgstr ""
+msgstr "Kombinovaný fragment"
 
 #: worktoolbar.cpp:335
 #, kde-format
@@ -9166,17 +9183,17 @@ msgstr "Přijmout časovou událost"
 #: worktoolbar.cpp:354
 #, kde-format
 msgid "Fork/Join"
-msgstr "Rozvětvení/Spojení"
+msgstr "Větev/spojení"
 
 #: worktoolbar.cpp:360
 #, kde-format
 msgid "Interface Provider"
-msgstr ""
+msgstr "Poskytovatel rozhraní"
 
 #: worktoolbar.cpp:361
 #, kde-format
 msgid "Interface required"
-msgstr ""
+msgstr "Rozhraní vyžadováno"
 
 #: worktoolbar.cpp:367
 #, kde-format
@@ -9205,4 +9222,4 @@ msgstr "Stav"
 #: worktoolbar.cpp:388
 #, kde-format
 msgid "Pre/Post condition"
-msgstr ""
+msgstr "Předběžná a následná podmínka"
