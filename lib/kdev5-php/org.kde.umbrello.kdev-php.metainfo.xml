@@ -23,6 +23,7 @@
   <name xml:lang="it">Supporto PHP per KDevelop</name>
   <name xml:lang="ka">PHP-ის მხარდაჭერა KDevelop-ში</name>
   <name xml:lang="ko">KDevelop PHP 지원</name>
+  <name xml:lang="lv">KDevelop PHP atbalsts</name>
   <name xml:lang="nl">PHP ondersteuning in KDevelop</name>
   <name xml:lang="pl">Obsługa PHP dla KDevelop</name>
   <name xml:lang="pt">Suporte para PHP do KDevelop</name>
@@ -57,6 +58,7 @@
   <summary xml:lang="it">Supporto al linguaggio PHP per KDevelop</summary>
   <summary xml:lang="ka">PHP ენის მხარდაჭერა KDevelop-ისთვის</summary>
   <summary xml:lang="ko">KDevelop의 PHP 언어 지원</summary>
+  <summary xml:lang="lv">PHP valodas atbalsts KDevelop</summary>
   <summary xml:lang="nl">Ondersteuning van PHP-taal voor KDevelop</summary>
   <summary xml:lang="pl">Obsługa języka PHP dla KDevelop</summary>
   <summary xml:lang="pt">Suporte à linguagem PHP do KDevelop</summary>
