@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: umbrello\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 03:00+0000\n"
-"PO-Revision-Date: 2026-12-29 19:57+0300\n"
+"PO-Revision-Date: 2026-12-30 17:06+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -407,12 +407,12 @@ msgstr "Erişimciler herkese açık"
 #: codegenerators/cpp/cppcodegenerationform.cpp:60
 #, kde-format
 msgid "Create getters with 'get' prefix"
-msgstr "“get” önekiyle alıcılar oluştur"
+msgstr "“get” ön ekiyle alıcılar oluştur"
 
 #: codegenerators/cpp/cppcodegenerationform.cpp:64
 #, kde-format
 msgid "Remove prefix '[a-zA-Z]_' from accessor method names"
-msgstr "Erişimci yöntemi adlarından “[a-zA-Z]_” önekini kaldır"
+msgstr "Erişimci yöntemi adlarından “[a-zA-Z]_” ön ekini kaldır"
 
 #. i18n: ectx: label, entry (accessorMethodsStartWithUpperCase), group (CPP Code Generation)
 #: codegenerators/cpp/cppcodegenerationform.cpp:68 umbrello.kcfg:558
@@ -444,7 +444,7 @@ msgstr "Genel"
 #: codegenerators/cpp/cppcodegenerationformbase.ui:68 umbrello.kcfg:488
 #, kde-format
 msgid "Class member prefix"
-msgstr "Sınıf üyesi öneki"
+msgstr "Sınıf üyesi ön eki"
 
 #. i18n: ectx: attribute (title), widget (QWidget, ui_tabMethodBodyGeneration)
 #: codegenerators/cpp/cppcodegenerationformbase.ui:85
@@ -1089,7 +1089,7 @@ msgid ""
 "If a file already exists in the destination folder, select a different name "
 "to use by adding a suffix to the file name"
 msgstr ""
-"Hedef klasörde bir dosya hâlihazırda varsa dosya adına bir sonek ekleyerek "
+"Hedef klasörde bir dosya hâlihazırda varsa dosya adına bir son ek ekleyerek "
 "kullanılacak farklı bir ad seç"
 
 #. i18n: ectx: property (text), widget (QRadioButton, ui_radioButtonChangeName)
@@ -2972,7 +2972,7 @@ msgstr "Kendiliğinden kaydetme zaman aralığı (dakika):"
 #: dialogs/pages/generaloptionpage.cpp:96
 #, kde-format
 msgid "Set autosave suffix:"
-msgstr "Kendiliğinden kaydetme soneki:"
+msgstr "Kendiliğinden kaydetme son eki:"
 
 #: dialogs/pages/generaloptionpage.cpp:98
 #, kde-format
@@ -2988,9 +2988,9 @@ msgstr ""
 "gerçekleşirse kendiliğinden kaydetme dosyası ~/autosave.xmi dosyasına "
 "kaydedilecektir.</p><p>Zaten kaydettiyseniz kendiliğinden kaydetme dosyası, "
 "dosyayla aynı klasöre kaydedilecek ve dosyanın adı gibi adlandırılacak ve "
-"ardından belirtilen sonek gelecektir.</p><p>Sonek, kaydettiğiniz dosyanın "
-"sonekine eşitse kendiliğinden kaydetme, dosyanızın üzerine hemen yazar.</p></"
-"qt>"
+"ardından belirtilen son ek gelecektir.</p><p>Son ek, kaydettiğiniz dosyanın "
+"son ekine eşitse kendiliğinden kaydetme, dosyanızın üzerine hemen yazar.</"
+"p></qt>"
 
 #: dialogs/pages/generaloptionpage.cpp:109
 #, kde-format
@@ -6215,13 +6215,13 @@ msgstr "Kendiliğinden Kaydetme Aralığı (Eski)"
 #: umbrello.kcfg:74
 #, kde-format
 msgid "Auto Save Suffix"
-msgstr "Kendiliğinden Kaydetme Soneki"
+msgstr "Kendiliğinden Kaydetme Son Eki"
 
 #. i18n: ectx: whatsthis, entry (autosavesuffix), group (General Options)
 #: umbrello.kcfg:75
 #, kde-format
 msgid "The Suffix for the auto save file"
-msgstr "Kendiliğinden kaydedilen dosya için sonek"
+msgstr "Kendiliğinden kaydedilen dosya için son ek"
 
 #. i18n: ectx: label, entry (loadlast), group (General Options)
 #: umbrello.kcfg:79
@@ -6839,7 +6839,7 @@ msgstr "Erişimcilerin kendiliğinden üretimini etkinleştirir/devre dışı b�
 #: umbrello.kcfg:489
 #, kde-format
 msgid "The prefix for class members"
-msgstr "Sınıf üyeleri için önek"
+msgstr "Sınıf üyeleri için ön ek"
 
 #. i18n: ectx: label, entry (inlineAccessors), group (CPP Code Generation)
 #: umbrello.kcfg:493
@@ -6981,25 +6981,25 @@ msgstr "Sanal yıkıcıları etkinleştirir/devre dışı bırakır"
 #: umbrello.kcfg:548
 #, kde-format
 msgid "Getters with 'get' prefix"
-msgstr "“get” önekine sahip alıcılar"
+msgstr "“get” ön ekine sahip alıcılar"
 
 #. i18n: ectx: whatsthis, entry (getterWithGetPrefix), group (CPP Code Generation)
 #: umbrello.kcfg:549
 #, kde-format
 msgid "If enabled, create getters with 'get' prefix"
-msgstr "Etkinleştirilirse “get” önekine sahip alıcılar oluştur"
+msgstr "Etkinleştirilirse “get” ön ekine sahip alıcılar oluştur"
 
 #. i18n: ectx: label, entry (removePrefixFromAccessorMethods), group (CPP Code Generation)
 #: umbrello.kcfg:553
 #, kde-format
 msgid "Remove prefix '[a-zA-Z]_' from accessor methods"
-msgstr "Erişimci yöntemlerinden “[a-zA-Z]_” önekini kaldır"
+msgstr "Erişimci yöntemlerinden “[a-zA-Z]_” ön ekini kaldır"
 
 #. i18n: ectx: whatsthis, entry (removePrefixFromAccessorMethods), group (CPP Code Generation)
 #: umbrello.kcfg:554
 #, kde-format
 msgid "If enabled, remove prefix '[a-zA-Z]_' from accessor methods"
-msgstr "Etkinleştirilirse erişimci yöntemlerinden “[a-zA-Z]_” önekini kaldır"
+msgstr "Etkinleştirilirse erişimci yöntemlerinden “[a-zA-Z]_” ön ekini kaldır"
 
 #. i18n: ectx: whatsthis, entry (accessorMethodsStartWithUpperCase), group (CPP Code Generation)
 #: umbrello.kcfg:559
